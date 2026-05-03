@@ -1,0 +1,981 @@
+{
+  "kanji": [
+    {
+      "chars": "何度",
+      "readings": "なんど",
+      "meaning": "how many times; how many degrees (temperature, angle, etc.)",
+      "notes": "",
+      "jisho": {
+        "slug": "何度",
+        "is_common": true,
+        "tags": [
+          "wanikani9"
+        ],
+        "jlpt": [],
+        "japanese": [
+          {
+            "word": "何度",
+            "reading": "なんど"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "how many times"
+            ],
+            "parts_of_speech": [
+              "Noun",
+              "Adverb (fukushi)"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "how many degrees (temperature, angle, etc.)"
+            ],
+            "parts_of_speech": [
+              "Noun"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      },
+      "id": "856b26af-927f-4339-a738-5ce5b5265c55",
+      "createdAt": "2026-05-02T18:34:01.826Z"
+    },
+    {
+      "chars": "何回",
+      "readings": "なんかい",
+      "meaning": "how many times",
+      "notes": "",
+      "jisho": {
+        "slug": "何回",
+        "is_common": true,
+        "tags": [
+          "wanikani5"
+        ],
+        "jlpt": [],
+        "japanese": [
+          {
+            "word": "何回",
+            "reading": "なんかい"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "how many times"
+            ],
+            "parts_of_speech": [
+              "Noun"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      },
+      "id": "14273cdb-844b-449f-bb78-b989f96ab9e2",
+      "createdAt": "2026-05-02T18:34:22.811Z"
+    },
+    {
+      "chars": "叫ぶ",
+      "readings": "さけぶ",
+      "meaning": "to shout; to cry (out); to scream",
+      "notes": "",
+      "jisho": {
+        "slug": "叫ぶ",
+        "is_common": true,
+        "tags": [
+          "wanikani44"
+        ],
+        "jlpt": [
+          "jlpt-n3"
+        ],
+        "japanese": [
+          {
+            "word": "叫ぶ",
+            "reading": "さけぶ"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "to shout",
+              "to cry (out)",
+              "to scream",
+              "to shriek",
+              "to yell",
+              "to exclaim"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'bu' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to clamor (for or against)",
+              "to advocate",
+              "to insist",
+              "to protest",
+              "to appeal"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'bu' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      },
+      "id": "6c51ae20-3aa8-4521-b550-c1e26d6a66ed",
+      "createdAt": "2026-05-02T18:34:34.571Z"
+    },
+    {
+      "chars": "怪獣",
+      "readings": "かいじゅう",
+      "meaning": "monster",
+      "notes": "「怪」 (かい) means mysterious/suspicious, like a strange phenomenon. 「獣」 (じゅう) means beast/animal. So, a 'mysterious beast' is a monster.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "aaee8477-473d-42c3-903f-2b9a1a6e9103",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "噛み潰す",
+      "readings": "かみつぶす",
+      "meaning": "to crush by biting",
+      "notes": "「噛む」 (かむ) is to bite. 「潰す」 (つぶす) is to crush/smash. Together, it's 'bite and crush'.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "e369fa29-7fc1-48f3-be35-a4a61a57b08c",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "螺旋",
+      "readings": "らせん",
+      "meaning": "spiral; helix",
+      "notes": "「螺」 (ら) refers to a spiral shell (like a conch). 「旋」 (せん) means to revolve/rotate. Think of a 'revolving shell' for a spiral.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "58a78e48-792d-44ca-a676-d15cbfd2526e",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "知恵の輪",
+      "readings": "ちえのわ",
+      "meaning": "wisdom ring (puzzle)",
+      "notes": "「知恵」 (ちえ) is wisdom/intelligence. 「輪」 (わ) is a ring/loop. A 'ring of wisdom' is a puzzle that tests your intellect.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "744af57f-b4b4-4cc8-9cac-a5ec041a6b48",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "朝焼け",
+      "readings": "あさやけ",
+      "meaning": "morning glow; sunrise colors",
+      "notes": "「朝」 (あさ) is morning. 「焼け」 (やけ) comes from 「焼ける」 (やける) meaning to burn/be scorched, referring to the sky being 'burnt' with color. So, 'morning burn' is the sunrise glow.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "fcf78764-87ac-4781-bc5e-ce2eb6d52833",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "好都合",
+      "readings": "こうつごう",
+      "meaning": "convenient; opportune",
+      "notes": "「好」 (こう) means good/favorable. 「都合」 (つごう) means circumstances/convenience. So, 'favorable circumstances' is convenient.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "2e2e7651-1b1a-444b-b352-1ae48bc88317",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "未完成",
+      "readings": "みかんせい",
+      "meaning": "incomplete; unfinished",
+      "notes": "「未」 (み) is a prefix meaning 'not yet'. 「完成」 (かんせい) means completion. So, 'not yet complete' is incomplete.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "301c2440-6402-4f1f-a894-1e70b415c65b",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "懐柔",
+      "readings": "かいじゅう",
+      "meaning": "to pacify; to coax",
+      "notes": "「懐」 (かい) means bosom/cherish. 「柔」 (じゅう) means soft/gentle. To 'gently embrace' implies pacifying or winning over.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "d6098e46-d41c-41de-84e6-52a2c3ad2ddd",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "延長線上",
+      "readings": "えんちょうせんじょう",
+      "meaning": "on the extension (of a line)",
+      "notes": "「延」 (えん) means extend. 「長」 (ちょう) means long. 「線」 (せん) means line. 「上」 (じょう) means on/above. So, 'on the extended line'.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "3f8d0fc5-8637-4a06-9e45-681200456153",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "chars": "何光年",
+      "readings": "なんこうねん",
+      "meaning": "how many light-years",
+      "notes": "「何」 (なん) is 'what/how many'. 「光」 (こう) is light. 「年」 (ねん) is year. So, 'how many light years'.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "18a98b2e-5652-4347-beb6-cc1a54af1bdb",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "何度でも",
+      "reading": "なんどでも",
+      "meaning": "again and again; any number of times",
+      "notes": "Emphasizes repetition or persistence.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "08e22541-e53b-4566-8aba-3215530c25c7",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "叫ぶ",
+      "reading": "さけぶ",
+      "meaning": "to shout; to cry out",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "b8f17d69-6a65-434d-b0f4-1a85b0ccb0b2",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "怪獣",
+      "reading": "かいじゅう",
+      "meaning": "monster; strange beast",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "82ce317e-7e0a-4a6e-b2ac-0d7eccd6e133",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "残す",
+      "reading": "のこす",
+      "meaning": "to leave behind; to save",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "82aea04b-7f38-43bc-9470-3e65b60d7c98",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "秘密",
+      "reading": "ひみつ",
+      "meaning": "secret",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "fe91caae-a06c-4eda-9258-b0d51062ac4d",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "だんだん",
+      "reading": "だんだん",
+      "meaning": "gradually; by degrees",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "fde7a0f1-33f2-4282-9083-32b864db58ee",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "星々",
+      "reading": "ほしぼし",
+      "meaning": "stars (plural, poetic)",
+      "notes": "「星」 (ほし) is singular. The repetition of the kanji with the iteration mark (々) creates a plural, often poetic, form.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "a49fe40b-3493-4714-85ba-37d1764e68ca",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "順々",
+      "reading": "じゅんじゅん",
+      "meaning": "in order; in sequence",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "97281a80-a592-4795-af5d-ca3a14cafaa1",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "噛み潰す",
+      "reading": "かみつぶす",
+      "meaning": "to crush by biting; to chew up",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "b28e8b60-5191-4ba2-b846-4752774a6bfa",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "溶ける",
+      "reading": "とける",
+      "meaning": "to melt; to dissolve",
+      "notes": "Distinguish from 「解ける」 (とける - to be solved/untied).",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "3cb1d1c8-1a1a-4145-bcab-5734f2f2452a",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "淡々",
+      "reading": "たんたん",
+      "meaning": "dispassionate; indifferent; plain; simple",
+      "notes": "Often used to describe an action done calmly, without strong emotion.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "33f5702a-54ef-4a8f-a62c-869088b3249c",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "溢れ落ちる",
+      "reading": "あふれおちる",
+      "meaning": "to overflow and fall; to spill out",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "2bdb4598-de21-421b-880c-f064c10e6d22",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "本当",
+      "reading": "ほんとう",
+      "meaning": "truth; reality",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "9060dc7f-0551-4a24-b362-b2d8a46f08cd",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "螺旋",
+      "reading": "らせん",
+      "meaning": "spiral; helix",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "b73d5eff-a8d7-4476-9c29-1cf9d6f81d0d",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "知恵の輪",
+      "reading": "ちえのわ",
+      "meaning": "wisdom ring (type of puzzle)",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "8825b840-4844-4d0e-866a-2ed41a2c99af",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "解ける",
+      "reading": "とける",
+      "meaning": "to be solved; to be untied",
+      "notes": "Distinguish from 「溶ける」 (とける - to melt).",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "929b006e-696c-414c-a5dc-a7b176298782",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "丘",
+      "reading": "おか",
+      "meaning": "hill",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "47f6e376-25f4-45b7-8a4e-dc46c4657441",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "寂しさ",
+      "reading": "さびしさ",
+      "meaning": "loneliness; solitude",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "918b2097-dc1d-4c1c-859b-d0d9c0816bc9",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "朝焼け",
+      "reading": "あさやけ",
+      "meaning": "morning glow; sunrise colors",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "c5c2026f-d5c3-45c9-a7dd-85954ac11473",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "染まる",
+      "reading": "そまる",
+      "meaning": "to be dyed; to be stained; to be influenced",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "210a4853-33b0-4cca-aa43-07362f40db14",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "好都合",
+      "reading": "こうつごう",
+      "meaning": "convenient; opportune; favorable",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "6490a215-0a08-4d9d-bfbd-d9cf224d1dcd",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "未完成",
+      "reading": "みかんせい",
+      "meaning": "incomplete; unfinished",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "3880daf4-9224-4951-ad7c-09786f00022d",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "消える",
+      "reading": "きえる",
+      "meaning": "to disappear; to vanish",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "c9a966f9-3b5e-4724-849d-ae829e46da0d",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "知識",
+      "reading": "ちしき",
+      "meaning": "knowledge; information",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "c52d2b28-6080-4b90-9050-b32952a73a9a",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "散る",
+      "reading": "ちる",
+      "meaning": "to scatter; to fall (e.g., petals)",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "d3f8884d-47a5-44be-bba0-9a6a93a7f044",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "実",
+      "reading": "み",
+      "meaning": "fruit; nut; seed",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "fe560595-a77b-415b-899e-4311a99d40ff",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "花びら",
+      "reading": "はなびら",
+      "meaning": "petal",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "7f12a34a-17b9-443a-8a75-9d8991fbddaa",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "単純",
+      "reading": "たんじゅん",
+      "meaning": "simple; uncomplicated",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "6dc0ef30-662e-463d-818b-f40c05e7c69f",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "懐柔",
+      "reading": "かいじゅう",
+      "meaning": "to pacify; to coax; to win over",
+      "notes": "Often implies a subtle, gentle persuasion or taming.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "d5878a95-8a9c-4e19-af19-888d72679991",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "ひそひそ",
+      "reading": "ひそひそ",
+      "meaning": "whispering; secretly; quietly",
+      "notes": "Onomatopoeia for whispering or doing something stealthily.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "99d2f039-6ad9-4c12-a6e7-e172d111f5ba",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "咲く",
+      "reading": "さく",
+      "meaning": "to bloom; to blossom",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "5f19b1f4-8bf0-427d-86cd-682c08a3bf4d",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "延長線上",
+      "reading": "えんちょうせんじょう",
+      "meaning": "on the extension (of a line); in the extended line",
+      "notes": "Figuratively, it can mean 'as a continuation of' or 'in the same vein as'.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "4bd30884-14ea-490a-9c43-f036894bd87c",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "辿る",
+      "reading": "たどる",
+      "meaning": "to follow (a path); to trace (a history)",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "af637388-4ad5-43d8-8076-94bea5548f03",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "淋しさ",
+      "reading": "さびしさ",
+      "meaning": "loneliness; solitude",
+      "notes": "Same meaning as 寂しさ, but with a slightly different nuance or emphasis, often used in poetic contexts.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "2fffdb00-9d50-40cc-b07a-3b9e57546cb8",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "暗がり",
+      "reading": "くらがり",
+      "meaning": "darkness; dark place",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "e2cdaf17-f5a2-43ee-a712-be5516718ccf",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "慣れる",
+      "reading": "なれる",
+      "meaning": "to get used to; to become accustomed to",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "01e75abe-6b23-487c-b6a3-b3af11d386b8",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "光る",
+      "reading": "ひかる",
+      "meaning": "to shine; to glitter",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "44948757-322c-4634-90b4-52eb9495f161",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "進む",
+      "reading": "すすむ",
+      "meaning": "to advance; to proceed",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "42d92d11-5b25-4ce9-b813-f8df2d3d0b38",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    },
+    {
+      "word": "何光年",
+      "reading": "なんこうねん",
+      "meaning": "how many light-years",
+      "notes": "",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "c7674d1e-191b-4eca-bb06-720de76ded08",
+      "createdAt": "2026-05-03T08:34:50.233Z"
+    }
+  ],
+  "srsMap": {
+    "kanji:856b26af-927f-4339-a738-5ce5b5265c55": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-02T18:34:01.826Z"
+    },
+    "kanji:14273cdb-844b-449f-bb78-b989f96ab9e2": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-02T18:34:22.811Z"
+    },
+    "kanji:6c51ae20-3aa8-4521-b550-c1e26d6a66ed": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-02T18:34:34.571Z"
+    },
+    "kanji:aaee8477-473d-42c3-903f-2b9a1a6e9103": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:31:53.955Z"
+    },
+    "kanji:e369fa29-7fc1-48f3-be35-a4a61a57b08c": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:33:55.599Z"
+    },
+    "kanji:58a78e48-792d-44ca-a676-d15cbfd2526e": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:30:10.042Z"
+    },
+    "kanji:744af57f-b4b4-4cc8-9cac-a5ec041a6b48": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "kanji:fcf78764-87ac-4781-bc5e-ce2eb6d52833": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "kanji:2e2e7651-1b1a-444b-b352-1ae48bc88317": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "kanji:301c2440-6402-4f1f-a894-1e70b415c65b": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:35:11.031Z"
+    },
+    "kanji:d6098e46-d41c-41de-84e6-52a2c3ad2ddd": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "kanji:3f8d0fc5-8637-4a06-9e45-681200456153": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "kanji:18a98b2e-5652-4347-beb6-cc1a54af1bdb": {
+      "ease": 2.5,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-04T03:30:00.000Z"
+    },
+    "vocabulary:08e22541-e53b-4566-8aba-3215530c25c7": {
+      "ease": 2.5,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-04T03:30:00.000Z"
+    },
+    "vocabulary:b8f17d69-6a65-434d-b0f4-1a85b0ccb0b2": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:82ce317e-7e0a-4a6e-b2ac-0d7eccd6e133": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:82aea04b-7f38-43bc-9470-3e65b60d7c98": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:fe91caae-a06c-4eda-9258-b0d51062ac4d": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:fde7a0f1-33f2-4282-9083-32b864db58ee": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:a49fe40b-3493-4714-85ba-37d1764e68ca": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:97281a80-a592-4795-af5d-ca3a14cafaa1": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:b28e8b60-5191-4ba2-b846-4752774a6bfa": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:3cb1d1c8-1a1a-4145-bcab-5734f2f2452a": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:29:55.911Z"
+    },
+    "vocabulary:33f5702a-54ef-4a8f-a62c-869088b3249c": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:2bdb4598-de21-421b-880c-f064c10e6d22": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:9060dc7f-0551-4a24-b362-b2d8a46f08cd": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:b73d5eff-a8d7-4476-9c29-1cf9d6f81d0d": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:29:28.650Z"
+    },
+    "vocabulary:8825b840-4844-4d0e-866a-2ed41a2c99af": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:929b006e-696c-414c-a5dc-a7b176298782": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:47f6e376-25f4-45b7-8a4e-dc46c4657441": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:30:23.014Z"
+    },
+    "vocabulary:918b2097-dc1d-4c1c-859b-d0d9c0816bc9": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:33:15.076Z"
+    },
+    "vocabulary:c5c2026f-d5c3-45c9-a7dd-85954ac11473": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:210a4853-33b0-4cca-aa43-07362f40db14": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:38:24.807Z"
+    },
+    "vocabulary:6490a215-0a08-4d9d-bfbd-d9cf224d1dcd": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:3880daf4-9224-4951-ad7c-09786f00022d": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:c9a966f9-3b5e-4724-849d-ae829e46da0d": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:34:13.443Z"
+    },
+    "vocabulary:c52d2b28-6080-4b90-9050-b32952a73a9a": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:28:20.518Z"
+    },
+    "vocabulary:d3f8884d-47a5-44be-bba0-9a6a93a7f044": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:35:47.235Z"
+    },
+    "vocabulary:fe560595-a77b-415b-899e-4311a99d40ff": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:28:26.734Z"
+    },
+    "vocabulary:7f12a34a-17b9-443a-8a75-9d8991fbddaa": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:6dc0ef30-662e-463d-818b-f40c05e7c69f": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:d5878a95-8a9c-4e19-af19-888d72679991": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:99d2f039-6ad9-4c12-a6e7-e172d111f5ba": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:38:40.541Z"
+    },
+    "vocabulary:5f19b1f4-8bf0-427d-86cd-682c08a3bf4d": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:4bd30884-14ea-490a-9c43-f036894bd87c": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:27:42.787Z"
+    },
+    "vocabulary:af637388-4ad5-43d8-8076-94bea5548f03": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:32:18.862Z"
+    },
+    "vocabulary:2fffdb00-9d50-40cc-b07a-3b9e57546cb8": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:e2cdaf17-f5a2-43ee-a712-be5516718ccf": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:27:16.492Z"
+    },
+    "vocabulary:01e75abe-6b23-487c-b6a3-b3af11d386b8": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:39:39.646Z"
+    },
+    "vocabulary:44948757-322c-4634-90b4-52eb9495f161": {
+      "ease": 2.5,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-04T03:30:00.000Z"
+    },
+    "vocabulary:42d92d11-5b25-4ce9-b813-f8df2d3d0b38": {
+      "ease": 2.5,
+      "intervalDays": 0,
+      "repetitions": 0,
+      "due": "2026-05-03T08:34:52.041Z"
+    },
+    "vocabulary:c7674d1e-191b-4eca-bb06-720de76ded08": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-03T09:36:20.665Z"
+    }
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "passages": [
+    {
+      "id": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "title": "kaijuu song",
+      "body": "何度でも\n何度でも叫ぶ\nこの暗い夜の怪獣になっても\nここに残しておきたいんだよ\nこの秘密を\nだんだん食べる\n赤と青の星々\n未来から過去\n順々に食べる\n何十回も噛み潰し\n溶けたなら飲もう\n淡々と知る\n知ればまた溢れ落ちる\n昨日までの本当\n順々と知る\n何十螺旋の知恵の輪\n解けるまで行こう\n丘の上で星を見ると感じるこの寂しさも\n朝焼けで手が染まる頃にはもう忘れてるんだ\nこの世界は好都合に未完成\nだから知りたいんだ\nでも怪獣みたいに遠く遠く叫んでも\nまた消えてしまうんだ\nだからきっと\n何度でも見る\nこの暗い夜の空を\n何千回も\n君に話しておきたいんだよ\nこの知識を\n淡々と散る\n散ればまた次の実\n花びらは過去\n単純に生きる\n懐柔された土と木\nひそひそと咲こう\n点と線の延長線上を辿るこの淋しさも\n暗がりで目が慣れる頃にはもう忘れてるんだ\nこの世界は好都合に未完成\n僕は知りたいんだ\nだから怪獣みたいに遠くへ遠くへ叫んで\nただ消えていくんだ\nでもこの未来は好都合に光ってる\nだから進むんだ\n今何光年も遠く 遠く 遠く叫んで\nまた怪獣になるんだ",
+      "createdAt": "2026-05-02T19:04:02.432Z",
+      "updatedAt": "2026-05-02T19:15:17.748Z",
+      "analysis": {
+        "bodySha256": "23788785b746c704c7d75449505db718c012a1e9c86466fbb85194601f73af80",
+        "analyzedAt": "2026-05-02T19:15:17.723Z",
+        "model": "gemini-2.5-flash",
+        "studyGuideMarkdown": "This piece is a profound and evocative poem, likely lyrics, exploring themes of knowledge, memory, and existence within a vast, cosmic context. It uses striking imagery and repetition to convey a sense of persistent inquiry and the transient nature of understanding and emotion.\n\n### Key Themes & Concepts\n\n*   **The Pursuit of Knowledge (知る, 知識, 知恵の輪):** The speaker is driven to \"know\" (知る), consuming \"red and blue stars\" and \"the truth until yesterday.\" This pursuit is depicted as a continuous, almost insatiable process, like solving a \"wisdom ring of dozens of spirals\" (何十螺旋の知恵の輪).\n*   **Transience of Memory & Emotion:** A recurring motif is the forgetting of sadness and loneliness (寂しさも...もう忘れてるんだ) as time passes or circumstances change (e.g., morning glow, eyes adjusting to darkness). This highlights the ephemeral nature of human experience.\n*   **The Paradox of an \"Incomplete World\" (好都合に未完成):** This central paradox suggests that the world's incompleteness is not a flaw but a \"convenient\" state, implying it's what drives curiosity, growth, and the continuous search for meaning.\n*   **Cosmic Scale & Personal Struggle:** The poem juxtaposes vast cosmic imagery (stars, light-years, monsters) with intimate personal feelings (loneliness, desire to know, secrets). The speaker's cries are \"far, far away\" like a monster, yet deeply personal.\n*   **Persistence & Repetition (何度でも):** The phrase 「何度でも」 (again and again) underscores a relentless drive to see, to cry out, to learn, and to become. This repetition creates a powerful, almost ritualistic rhythm.\n\n### Literary Devices & Style\n\n*   **Repetition:** Phrases like 「何度でも」, 「順々に/順々と」, 「遠く遠く」, and the structure 「〜頃にはもう忘れてるんだ」 create a strong rhythmic flow and emphasize the cyclical nature of the themes.\n*   **Metaphor & Imagery:**\n    *   **\"Monster of this dark night\" (暗い夜の怪獣):** Represents a powerful, perhaps overwhelming, force or identity adopted in the pursuit of knowledge or expression.\n    *   **\"Consuming red and blue stars\" (赤と青の星々...食べる):** A vivid metaphor for absorbing vast amounts of information or experience.\n    *   **\"Hands stained by the morning glow\" (朝焼けで手が染まる):** Suggests the passage of time and the subtle, often unnoticed, changes it brings.\n    *   **\"Wisdom ring of dozens of spirals\" (何十螺旋の知恵の輪):** A complex puzzle representing the intricate nature of knowledge.\n    *   **\"Petals are the past\" (花びらは過去):** A simple yet profound image of transience and the cycle of life.\n*   **Contrasts:** The poem frequently presents opposing ideas: dark night vs. stars/morning glow, future vs. past, knowing vs. forgetting, scattering vs. bearing fruit, incompleteness vs. shining future.\n*   **Direct Address & Personal Reflection:** The frequent use of 「〜んだよ」 and 「〜んだ」 gives the poem a conversational, reflective, and emphatic tone, as if the speaker is sharing deep personal insights.\n\n### Performance & Interpretation Notes\n\n*   **Rhythm and Pacing:** Pay close attention to the repetitions and the relatively short lines. These contribute to a steady, almost incantatory rhythm. Allow pauses where the imagery shifts or a new thought begins.\n*   **Emotional Arc:** The poem moves between feelings of longing, wonder, sadness, determination, and a sense of acceptance. Convey these shifts in tone.\n*   **Figurative Language:** Embrace the metaphorical nature. For instance, \"becoming a monster\" isn't literal; it signifies a transformation or a powerful, perhaps overwhelming, state of being driven by intense desire.\n*   **Homophones:** Be mindful of words like 「解ける」 (to be solved/untied, as in a puzzle) and 「溶ける」 (to melt, as in something consumed). The context clearly differentiates them here, but their sonic similarity adds a subtle layer.\n*   **The \"Why\":** Many lines are followed by a reason or consequence (e.g., 「だから知りたいんだ」, 「だから進むんだ」). Emphasize these connections to highlight the speaker's motivations.",
+        "readingAid": "何度(なんど)でも\n何度(なんど)でも叫(さけ)ぶ\nこの暗(くら)い夜(よる)の怪獣(かいじゅう)になっても\nここに残(のこ)しておきたいんだよ\nこの秘密(ひみつ)を\nだんだん食(た)べる\n赤(あか)と青(あお)の星々(ほしぼし)\n未来(みらい)から過去(かこ)\n順々(じゅんじゅん)に食(た)べる\n何十回(なんじゅっかい)も噛(か)み潰(つぶ)し\n溶(と)けたなら飲(の)もう\n淡々(たんたん)と知(し)る\n知(し)ればまた溢(あふ)れ落(お)ちる\n昨日(きのう)までの本当(ほんとう)\n順々(じゅんじゅん)と知(し)る\n何十螺旋(なんじゅうらせん)の知恵(ちえ)の輪(わ)\n解(と)けるまで行(い)こう\n丘(おか)の上(うえ)で星(ほし)を見(み)ると感(かん)じるこの寂(さび)しさも\n朝焼(あさや)けで手(て)が染(そ)まる頃(ころ)にはもう忘(わす)れてるんだ\nこの世界(せかい)は好都合(こうつごう)に未完成(みかんせい)\nだから知(し)りたいんだ\nでも怪獣(かいじゅう)みたいに遠(とお)く遠(とお)く叫(さけ)んでも\nまた消(き)えてしまうんだ\nだからきっと\n何度(なんど)でも見(み)る\nこの暗(くら)い夜(よる)の空(そら)を\n何千回(なんぜんかい)も\n君(きみ)に話(はな)しておきたいんだよ\nこの知識(ちしき)を\n淡々(たんたん)と散(ち)る\n散(ち)ればまた次(つぎ)の実(み)\n花(はな)びらは過去(かこ)\n単純(たんじゅん)に生(い)きる\n懐柔(かいじゅう)された土(つち)と木(き)\nひそひそと咲(さ)こう\n点(てん)と線(せん)の延長線上(えんちょうせんじょう)を辿(たど)るこの淋(さび)しさも\n暗(くら)がりで目(め)が慣(な)れる頃(ころ)にはもう忘(わす)れてるんだ\nこの世界(せかい)は好都合(こうつごう)に未完成(みかんせい)\n僕(ぼく)は知(し)りたいんだ\nだから怪獣(かいじゅう)みたいに遠(とお)くへ遠(とお)くへ叫(さけ)んで\nただ消(き)えていくんだ\nでもこの未来(みらい)は好都合(こうつごう)に光(ひか)ってる\nだから進(すす)むんだ\n今(いま)何光年(なんこうねん)も遠(とお)く 遠(とお)く 遠(とお)く叫(さけ)んで\nまた怪獣(かいじゅう)になるんだ",
+        "segmentedTranslation": "何度でも\nAgain and again,\n何度でも叫ぶ\nAgain and again, I cry out.\nこの暗い夜の怪獣になっても\nEven if I become a monster of this dark night,\nここに残しておきたいんだよ\nI want to leave this here.\nこの秘密を\nThis secret.\nだんだん食べる\nGradually, I consume\n赤と青の星々\nThe red and blue stars.\n未来から過去\nFrom future to past,\n順々に食べる\nI consume them in order.\n何十回も噛み潰し\nCrushing them dozens of times,\n溶けたなら飲もう\nIf they melt, I'll drink them.\n淡々と知る\nI learn dispassionately.\n知ればまた溢れ落ちる\nIf I know, it overflows again.\n昨日までの本当\nThe truth until yesterday.\n順々と知る\nI learn it in sequence.\n何十螺旋の知恵の輪\nA wisdom ring of dozens of spirals.\n解けるまで行こう\nLet's go until it's solved.\n丘の上で星を見ると感じるこの寂しさも\nEven this loneliness I feel when watching stars on a hill,\n朝焼けで手が染まる頃にはもう忘れてるんだ\nBy the time my hands are stained by the morning glow, I've already forgotten it.\nこの世界は好都合に未完成\nThis world is conveniently incomplete.\nだから知りたいんだ\nThat's why I want to know.\nでも怪獣みたいに遠く遠く叫んでも\nBut even if I cry out far, far away like a monster,\nまた消えてしまうんだ\nIt just disappears again.\nだからきっと\nSo surely,\n何度でも見る\nAgain and again, I'll look at\nこの暗い夜の空を\nThis dark night sky.\n何千回も\nThousands of times,\n君に話しておきたいんだよ\nI want to tell you this.\nこの知識を\nThis knowledge.\n淡々と散る\nIt scatters dispassionately.\n散ればまた次の実\nIf it scatters, then comes the next fruit.\n花びらは過去\nPetals are the past.\n単純に生きる\nI live simply.\n懐柔された土と木\nPacified earth and trees.\nひそひそと咲こう\nLet's bloom quietly.\n点と線の延長線上を辿るこの淋しさも\nEven this loneliness of tracing the extension of points and lines,\n暗がりで目が慣れる頃にはもう忘れてるんだ\nBy the time my eyes adjust in the darkness, I've already forgotten it.\nこの世界は好都合に未完成\nThis world is conveniently incomplete.\n僕は知りたいんだ\nI want to know.\nだから怪獣みたいに遠くへ遠くへ叫んで\nSo, crying out far, far away like a monster,\nただ消えていくんだ\nI just fade away.\nでもこの未来は好都合に光ってる\nBut this future is conveniently shining.\nだから進むんだ\nThat's why I'll move forward.\n今何光年も遠く 遠く 遠く叫んで\nNow, crying out light-years away, far, far, far,\nまた怪獣になるんだ\nI become a monster again.",
+        "listeningTips": "This passage is rich in emotional depth and poetic rhythm, making it an excellent piece for advanced listening practice.\n\n1.  **Tune into the Repetition:** The repeated phrases like 「何度でも」, 「順々に」, 「遠く遠く」, and the 「〜頃にはもう忘れてるんだ」 structure are key. Listen for these patterns as they provide a rhythmic anchor and reinforce the central themes. They often signal a shift in focus or a return to a core idea.\n2.  **Identify the Speaker's Tone:** The speaker's tone shifts between determined (叫ぶ, 進む), reflective (知る, 見る), and melancholic (寂しさ, 忘れてる). Pay attention to intonation and pacing to catch these emotional nuances. The frequent use of 「〜んだよ」 and 「〜んだ」 often conveys a personal, explanatory, or emphatic feeling.\n3.  **Catch the Imagery:** Many lines evoke strong visual or sensory images (e.g., 暗い夜の怪獣, 赤と青の星々, 朝焼けで手が染まる). Try to visualize these as you listen; it will aid comprehension and help you connect with the poetic nature of the text.\n4.  **Distinguish Homophones:** While context usually helps, be mindful of words like 「溶ける」 (to melt) and 「解ける」 (to be solved). In a poetic context, both might be relevant, so listen carefully for the surrounding words.\n5.  **Focus on Particles for Nuance:** Advanced learners should pay close attention to particles like 「〜になっても」 (even if), 「〜ておきたい」 (want to keep/leave), and 「〜だから」 (therefore). These small words carry significant meaning and drive the logical and emotional flow of the passage.\n6.  **Practice with a Purpose:** Listen once for the overall mood, then again for specific phrases, and finally try to follow the narrative or philosophical thread. If it's lyrics, try to sing along to internalize the rhythm and phrasing.",
+        "grammarPoints": [
+          {
+            "id": "201332e8-1f39-4a91-af34-4f3095e24dfe",
+            "title": "〜になっても (ni natte mo) - Even if it becomes...",
+            "explanation": "This structure combines the verb 「なる」 (to become) in its て-form with the particle 「も」, meaning \"even if\" or \"even though.\" It expresses a concession, indicating that despite a certain condition or transformation, something else still holds true or happens.",
+            "exampleFromText": "この暗い夜の怪獣になっても"
+          },
+          {
+            "id": "565ec05e-9888-4e18-ba26-a3d6de3e095f",
+            "title": "〜ておきたい (te okitai) - Want to keep/leave (in a certain state)",
+            "explanation": "This combines the て-form of a verb with 「おく」 (to put, to place, to do something in advance or for future use) and then 「たい」 (want to do). It expresses a desire to keep something in a certain state, to leave something behind, or to do something in preparation.",
+            "exampleFromText": "ここに残しておきたいんだよ"
+          },
+          {
+            "id": "249062f3-60ee-45e8-a581-76d024e00d2f",
+            "title": "〜頃にはもう〜 (koro ni wa mou~) - By the time... already...",
+            "explanation": "This phrase indicates that by a certain point in time (頃), an action or state has already occurred or will have occurred. 「もう」 emphasizes that it's already happened.",
+            "exampleFromText": "朝焼けで手が染まる頃にはもう忘れてるんだ"
+          },
+          {
+            "id": "00b87a03-f2d5-4d0f-bc2f-7b24f231d78c",
+            "title": "〜に未完成 (ni mikansen) - In a conveniently incomplete way",
+            "explanation": "Here, 「に」 functions to turn the adjective 「好都合」 (convenient, opportune) into an adverb modifying 「未完成」 (incomplete). It describes *how* something is incomplete, adding a nuanced, often paradoxical, meaning.",
+            "exampleFromText": "この世界は好都合に未完成"
+          },
+          {
+            "id": "6c7921af-30cf-4b1f-a725-8e1aef953105",
+            "title": "〜てしまう (te shimau) - To end up doing; to do completely/regrettably",
+            "explanation": "The て-form of a verb followed by 「しまう」 indicates that an action is completed, often with a sense of finality, regret, or unintended consequence. In this context, it often implies something disappearing or fading away completely.",
+            "exampleFromText": "また消えてしまうんだ"
+          }
+        ],
+        "figurativeOrCultural": [
+          {
+            "id": "2e16a2b2-38cd-4180-a5d0-dc68568ef746",
+            "phrase": "この暗い夜の怪獣になっても",
+            "meaning": "Even if I become a monster of this dark night.",
+            "context": "This is a powerful metaphor for transformation or embracing a darker, perhaps less desirable, aspect of oneself in pursuit of a goal or to preserve something precious. The 'monster' here might symbolize a state of being consumed by a quest or a difficult truth."
+          },
+          {
+            "id": "b03257df-78ea-443b-842d-2a8071e3be8e",
+            "phrase": "何十螺旋の知恵の輪",
+            "meaning": "A wisdom ring of dozens of spirals.",
+            "context": "「知恵の輪」 is a traditional puzzle, often made of metal or wood, that requires ingenuity to solve. Adding 「何十螺旋」 (dozens of spirals) emphasizes its extreme complexity and the profound, intricate nature of the knowledge or problem being contemplated. It's a metaphor for a deep, challenging intellectual pursuit."
+          },
+          {
+            "id": "07bd04ee-6d82-4b31-bb98-a66439f2bca5",
+            "phrase": "朝焼けで手が染まる頃にはもう忘れてるんだ",
+            "meaning": "By the time my hands are stained by the morning glow, I've already forgotten it.",
+            "context": "「手が染まる」 literally means 'hands are stained' or 'dyed.' Here, it's a poetic image referring to the colors of the sunrise (朝焼け) painting the sky and, by extension, the observer. It signifies the passage of time and the transient nature of memory, where even profound feelings or observations are forgotten with the dawn of a new day."
+          },
+          {
+            "id": "31a8fe0e-2d7b-4966-af4d-46c01b247b77",
+            "phrase": "この世界は好都合に未完成",
+            "meaning": "This world is conveniently incomplete.",
+            "context": "This is a profound, paradoxical statement. \"Conveniently incomplete\" suggests that its incompleteness is not a flaw but rather a feature that allows for growth, discovery, and the continuous pursuit of knowledge. It implies that a 'complete' world would leave no room for human endeavor or curiosity."
+          },
+          {
+            "id": "76b84136-e811-4d14-a061-28a56356c8aa",
+            "phrase": "懐柔された土と木",
+            "meaning": "Pacified/coaxed earth and trees.",
+            "context": "「懐柔」 means to pacify, coax, or win over. Applied to inanimate objects like earth and trees, it suggests a state where nature has been subdued, influenced, or perhaps even tamed by human presence or the passage of time. It could imply a sense of resignation or quiet acceptance in the natural world."
+          }
+        ],
+        "vocabulary": [
+          {
+            "id": "7fc85a5b-f008-40d1-b4fe-b8f26965f933",
+            "surface": "何度でも",
+            "reading": "なんどでも",
+            "english": "again and again; any number of times",
+            "note": "Emphasizes repetition or persistence."
+          },
+          {
+            "id": "dd45dafd-1854-447b-b715-ac55d81e004e",
+            "surface": "叫ぶ",
+            "reading": "さけぶ",
+            "english": "to shout; to cry out",
+            "note": ""
+          },
+          {
+            "id": "4df8ab63-130c-4d06-b993-6a4334477fb7",
+            "surface": "怪獣",
+            "reading": "かいじゅう",
+            "english": "monster; strange beast",
+            "note": ""
+          },
+          {
+            "id": "d8569f00-0b37-4a31-965a-391df6fb68d6",
+            "surface": "残す",
+            "reading": "のこす",
+            "english": "to leave behind; to save",
+            "note": ""
+          },
+          {
+            "id": "ce2a98e6-c058-4c25-a68a-a7105d9d5475",
+            "surface": "秘密",
+            "reading": "ひみつ",
+            "english": "secret",
+            "note": ""
+          },
+          {
+            "id": "bec70430-873e-4d50-b561-073a4657fb50",
+            "surface": "だんだん",
+            "reading": "だんだん",
+            "english": "gradually; by degrees",
+            "note": ""
+          },
+          {
+            "id": "eb940ff4-b054-4e58-9035-f01fe464adc4",
+            "surface": "星々",
+            "reading": "ほしぼし",
+            "english": "stars (plural, poetic)",
+            "note": "「星」 (ほし) is singular. The repetition of the kanji with the iteration mark (々) creates a plural, often poetic, form."
+          },
+          {
+            "id": "28fceaa4-1603-4f0d-bd40-86a3b2821028",
+            "surface": "順々",
+            "reading": "じゅんじゅん",
+            "english": "in order; in sequence",
+            "note": ""
+          },
+          {
+            "id": "869d1929-dc48-45e4-b454-03acc77df861",
+            "surface": "噛み潰す",
+            "reading": "かみつぶす",
+            "english": "to crush by biting; to chew up",
+            "note": ""
+          },
+          {
+            "id": "b91d440b-5820-4145-8b40-5132c19b67fd",
+            "surface": "溶ける",
+            "reading": "とける",
+            "english": "to melt; to dissolve",
+            "note": "Distinguish from 「解ける」 (とける - to be solved/untied)."
+          },
+          {
+            "id": "b523bcc4-a8bb-43f9-8602-733711fb94c3",
+            "surface": "淡々",
+            "reading": "たんたん",
+            "english": "dispassionate; indifferent; plain; simple",
+            "note": "Often used to describe an action done calmly, without strong emotion."
+          },
+          {
+            "id": "218220ac-6718-463e-94cc-bdf21831db79",
+            "surface": "溢れ落ちる",
+            "reading": "あふれおちる",
+            "english": "to overflow and fall; to spill out",
+            "note": ""
+          },
+          {
+            "id": "03ea7756-5da8-4bcc-ba8b-dc5f496d718b",
+            "surface": "本当",
+            "reading": "ほんとう",
+            "english": "truth; reality",
+            "note": ""
+          },
+          {
+            "id": "a737f8e4-2bfa-4359-a820-c9c70d91d617",
+            "surface": "螺旋",
+            "reading": "らせん",
+            "english": "spiral; helix",
+            "note": ""
+          },
+          {
+            "id": "d06e4935-ca4a-4abe-9ecc-64b0cf1d9acf",
+            "surface": "知恵の輪",
+            "reading": "ちえのわ",
+            "english": "wisdom ring (type of puzzle)",
+            "note": ""
+          },
+          {
+            "id": "032029b5-cb7f-49c4-9d16-5c98ef9b3c32",
+            "surface": "解ける",
+            "reading": "とける",
+            "english": "to be solved; to be untied",
+            "note": "Distinguish from 「溶ける」 (とける - to melt)."
+          },
+          {
+            "id": "06a753d5-eb68-4c81-a51d-c4f22b2cb577",
+            "surface": "丘",
+            "reading": "おか",
+            "english": "hill",
+            "note": ""
+          },
+          {
+            "id": "e5abbed3-d31e-47c7-9fd3-04e63a95550a",
+            "surface": "寂しさ",
+            "reading": "さびしさ",
+            "english": "loneliness; solitude",
+            "note": ""
+          },
+          {
+            "id": "5b051f74-5e12-47fd-a6d1-7c26a916b0ef",
+            "surface": "朝焼け",
+            "reading": "あさやけ",
+            "english": "morning glow; sunrise colors",
+            "note": ""
+          },
+          {
+            "id": "9c824e28-a10d-4376-9894-c53ac240272b",
+            "surface": "染まる",
+            "reading": "そまる",
+            "english": "to be dyed; to be stained; to be influenced",
+            "note": ""
+          },
+          {
+            "id": "39a56066-d5a6-45cb-ba6f-cbd7c26fb230",
+            "surface": "好都合",
+            "reading": "こうつごう",
+            "english": "convenient; opportune; favorable",
+            "note": ""
+          },
+          {
+            "id": "bb111914-ee65-44c1-a2fb-0cde7375d6e1",
+            "surface": "未完成",
+            "reading": "みかんせい",
+            "english": "incomplete; unfinished",
+            "note": ""
+          },
+          {
+            "id": "ea6677a4-c83a-4c9a-964a-a6ab33f11a22",
+            "surface": "消える",
+            "reading": "きえる",
+            "english": "to disappear; to vanish",
+            "note": ""
+          },
+          {
+            "id": "72771f3d-3c48-42b6-8e9f-fd5c04025241",
+            "surface": "知識",
+            "reading": "ちしき",
+            "english": "knowledge; information",
+            "note": ""
+          },
+          {
+            "id": "c12a460a-265e-4239-9c32-9ae904da1603",
+            "surface": "散る",
+            "reading": "ちる",
+            "english": "to scatter; to fall (e.g., petals)",
+            "note": ""
+          },
+          {
+            "id": "5eff7a46-6f73-42f5-b8e5-6f4e913e1da5",
+            "surface": "実",
+            "reading": "み",
+            "english": "fruit; nut; seed",
+            "note": ""
+          },
+          {
+            "id": "ab956180-07c1-4bc8-82b1-974745fc1b4c",
+            "surface": "花びら",
+            "reading": "はなびら",
+            "english": "petal",
+            "note": ""
+          },
+          {
+            "id": "2850281f-54db-4098-a1fb-c355ef309ff3",
+            "surface": "単純",
+            "reading": "たんじゅん",
+            "english": "simple; uncomplicated",
+            "note": ""
+          },
+          {
+            "id": "33a3f8c1-c183-4e6f-af9e-667bfb1e7f06",
+            "surface": "懐柔",
+            "reading": "かいじゅう",
+            "english": "to pacify; to coax; to win over",
+            "note": "Often implies a subtle, gentle persuasion or taming."
+          },
+          {
+            "id": "8f9c8de3-aa48-4b6a-84ff-8bcb1bacf207",
+            "surface": "ひそひそ",
+            "reading": "ひそひそ",
+            "english": "whispering; secretly; quietly",
+            "note": "Onomatopoeia for whispering or doing something stealthily."
+          },
+          {
+            "id": "f68156e2-4e56-422c-81a1-b4277b187db6",
+            "surface": "咲く",
+            "reading": "さく",
+            "english": "to bloom; to blossom",
+            "note": ""
+          },
+          {
+            "id": "c233df30-ff4b-451f-9d74-faee21bd6161",
+            "surface": "延長線上",
+            "reading": "えんちょうせんじょう",
+            "english": "on the extension (of a line); in the extended line",
+            "note": "Figuratively, it can mean 'as a continuation of' or 'in the same vein as'."
+          },
+          {
+            "id": "bca1cfed-b425-447c-8a97-98b36b0ee00a",
+            "surface": "辿る",
+            "reading": "たどる",
+            "english": "to follow (a path); to trace (a history)",
+            "note": ""
+          },
+          {
+            "id": "160b249a-dcf4-45da-b958-1a7eaa8df7b4",
+            "surface": "淋しさ",
+            "reading": "さびしさ",
+            "english": "loneliness; solitude",
+            "note": "Same meaning as 寂しさ, but with a slightly different nuance or emphasis, often used in poetic contexts."
+          },
+          {
+            "id": "95c3e3c5-f01b-42d2-b551-ef2434075c89",
+            "surface": "暗がり",
+            "reading": "くらがり",
+            "english": "darkness; dark place",
+            "note": ""
+          },
+          {
+            "id": "be077b28-fd61-4c29-8f3d-9c67c5b77df6",
+            "surface": "慣れる",
+            "reading": "なれる",
+            "english": "to get used to; to become accustomed to",
+            "note": ""
+          },
+          {
+            "id": "c6d07b46-55fc-4f53-9990-1352cc81b604",
+            "surface": "光る",
+            "reading": "ひかる",
+            "english": "to shine; to glitter",
+            "note": ""
+          },
+          {
+            "id": "12042fc7-2e16-4f98-9ee0-c23c7bb4b8cc",
+            "surface": "進む",
+            "reading": "すすむ",
+            "english": "to advance; to proceed",
+            "note": ""
+          },
+          {
+            "id": "0c88072e-f190-473f-b52a-31c949d5a232",
+            "surface": "何光年",
+            "reading": "なんこうねん",
+            "english": "how many light-years",
+            "note": ""
+          }
+        ],
+        "kanjiItems": [
+          {
+            "id": "25cc3e65-7b32-4beb-ad72-41e2bb8e7181",
+            "characters": "怪獣",
+            "readings": "かいじゅう",
+            "english": "monster",
+            "memoryTip": "「怪」 (かい) means mysterious/suspicious, like a strange phenomenon. 「獣」 (じゅう) means beast/animal. So, a 'mysterious beast' is a monster."
+          },
+          {
+            "id": "7f9a1cba-2599-4b42-96de-af453f49ff21",
+            "characters": "噛み潰す",
+            "readings": "かみつぶす",
+            "english": "to crush by biting",
+            "memoryTip": "「噛む」 (かむ) is to bite. 「潰す」 (つぶす) is to crush/smash. Together, it's 'bite and crush'."
+          },
+          {
+            "id": "ba0d1b8f-4859-4737-940b-1ad3c06c313b",
+            "characters": "螺旋",
+            "readings": "らせん",
+            "english": "spiral; helix",
+            "memoryTip": "「螺」 (ら) refers to a spiral shell (like a conch). 「旋」 (せん) means to revolve/rotate. Think of a 'revolving shell' for a spiral."
+          },
+          {
+            "id": "d7cef5b3-bb56-4377-bb9f-248523b0d276",
+            "characters": "知恵の輪",
+            "readings": "ちえのわ",
+            "english": "wisdom ring (puzzle)",
+            "memoryTip": "「知恵」 (ちえ) is wisdom/intelligence. 「輪」 (わ) is a ring/loop. A 'ring of wisdom' is a puzzle that tests your intellect."
+          },
+          {
+            "id": "f8637ba6-e8f8-4fd5-a8c2-4c0c1ec8bb0a",
+            "characters": "朝焼け",
+            "readings": "あさやけ",
+            "english": "morning glow; sunrise colors",
+            "memoryTip": "「朝」 (あさ) is morning. 「焼け」 (やけ) comes from 「焼ける」 (やける) meaning to burn/be scorched, referring to the sky being 'burnt' with color. So, 'morning burn' is the sunrise glow."
+          },
+          {
+            "id": "5141cce0-188a-4d0b-9f22-b90bed5a4977",
+            "characters": "好都合",
+            "readings": "こうつごう",
+            "english": "convenient; opportune",
+            "memoryTip": "「好」 (こう) means good/favorable. 「都合」 (つごう) means circumstances/convenience. So, 'favorable circumstances' is convenient."
+          },
+          {
+            "id": "c13d03de-1b6e-4bab-b92e-9d0c25ac07ea",
+            "characters": "未完成",
+            "readings": "みかんせい",
+            "english": "incomplete; unfinished",
+            "memoryTip": "「未」 (み) is a prefix meaning 'not yet'. 「完成」 (かんせい) means completion. So, 'not yet complete' is incomplete."
+          },
+          {
+            "id": "ecb6130c-29d8-44cf-ae4c-dcb1c3037007",
+            "characters": "懐柔",
+            "readings": "かいじゅう",
+            "english": "to pacify; to coax",
+            "memoryTip": "「懐」 (かい) means bosom/cherish. 「柔」 (じゅう) means soft/gentle. To 'gently embrace' implies pacifying or winning over."
+          },
+          {
+            "id": "461bb234-f356-47c6-87ef-efb01f7b8242",
+            "characters": "延長線上",
+            "readings": "えんちょうせんじょう",
+            "english": "on the extension (of a line)",
+            "memoryTip": "「延」 (えん) means extend. 「長」 (ちょう) means long. 「線」 (せん) means line. 「上」 (じょう) means on/above. So, 'on the extended line'."
+          },
+          {
+            "id": "92f0a470-782d-4326-9cff-36ecbcc438c4",
+            "characters": "何光年",
+            "readings": "なんこうねん",
+            "english": "how many light-years",
+            "memoryTip": "「何」 (なん) is 'what/how many'. 「光」 (こう) is light. 「年」 (ねん) is year. So, 'how many light years'."
+          }
+        ]
+      }
+    },
+    {
+      "id": "148989e7-b457-4a00-913b-f4b4eb6ae1df",
+      "title": "test passage 2",
+      "body": "",
+      "createdAt": "2026-05-02T19:15:37.510Z",
+      "updatedAt": "2026-05-02T19:15:43.515Z",
+      "analysis": null
+    }
+  ]
+}
