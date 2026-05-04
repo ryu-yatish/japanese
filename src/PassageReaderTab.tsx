@@ -5,6 +5,7 @@ import { responseToStoredAnalysis } from "./passageTypes";
 import { loadPassages, savePassages, requestPassageAnalysis } from "./passageApi";
 import { sha256HexUtf8, shortenHash } from "./textHash";
 import { ReaderMarkdown } from "./ReaderMarkdown";
+import { fetchKanjiShapeMerged, normalizeRadicalsForStorage } from "./kanjiComponentsApi";
 
 export function PassageReaderTab() {
   const { addKanji, addVocab } = useAppStore();
@@ -174,7 +175,7 @@ export function PassageReaderTab() {
     });
   }
 
-  function exportSelectedToLibrary() {
+  async function exportSelectedToLibrary() {
     if (!selected) return;
     const p = selected.analysis;
     if (!p) return;
@@ -186,13 +187,22 @@ export function PassageReaderTab() {
         const row = p.kanjiItems.find((x) => x.id === id);
         if (row && (row.characters.trim() || row.english.trim())) {
           const notes = row.memoryTip.trim();
+          const ch = row.characters.trim();
+          let radicalComponents: string[] | undefined;
+          try {
+            const merged = await fetchKanjiShapeMerged(ch);
+            radicalComponents = normalizeRadicalsForStorage(ch, merged);
+          } catch {
+            /* optional */
+          }
           addKanji({
-            chars: row.characters.trim(),
+            chars: ch,
             readings: row.readings.trim(),
             meaning: row.english.trim(),
             notes,
             sourcePassageId: selected.id,
             sourcePassageTitle: passageTitle,
+            radicalComponents,
           });
           n += 1;
         }

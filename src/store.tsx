@@ -27,6 +27,7 @@ interface AppStateCtx {
   addVocab: (draft: Omit<VocabEntry, "id" | "createdAt">) => void;
   deleteKanji: (id: string) => void;
   deleteVocab: (id: string) => void;
+  updateKanji: (id: string, patch: Partial<Omit<KanjiEntry, "id" | "createdAt">>) => void;
   flushSave: () => Promise<void>;
   gradeDeckItem: (kind: DeckKind, id: string, quality: number) => void;
   resetSrs: (scope: "all" | "kanji" | "vocabulary") => void;
@@ -117,6 +118,16 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [patch]
   );
 
+  const updateKanji = useCallback(
+    (id: string, upd: Partial<Omit<KanjiEntry, "id" | "createdAt">>) => {
+      patch((s) => ({
+        ...s,
+        kanji: s.kanji.map((k) => (k.id === id ? { ...k, ...upd } : k)),
+      }));
+    },
+    [patch]
+  );
+
   const deleteVocab = useCallback(
     (id: string) => {
       patch((s) => {
@@ -181,6 +192,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       addVocab,
       deleteKanji,
       deleteVocab,
+      updateKanji,
       flushSave,
       gradeDeckItem,
       resetSrs,
@@ -197,6 +209,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       addVocab,
       deleteKanji,
       deleteVocab,
+      updateKanji,
       flushSave,
       gradeDeckItem,
       resetSrs,

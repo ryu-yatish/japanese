@@ -21,6 +21,7 @@ import {
 } from "./passageFilter";
 import { getStoredStudyShowRomaji, persistStudyShowRomaji } from "./studyPrefs";
 import { readingToRomajiLine } from "./studyRomaji";
+import { fetchKanjiShapeMerged, normalizeRadicalsForStorage } from "./kanjiComponentsApi";
 
 function AssistBar(props: {
   value: AssistMode;
@@ -181,7 +182,115 @@ function jishoBrowseUrl(slug: string): string {
   return `https://jisho.org/word/${encodeURIComponent(slug)}`;
 }
 
+function KanjiShapePanel(props: { entry: KanjiEntry }) {
+  const { updateKanji } = useAppStore();
+  const chars = props.entry.chars.trim();
+  const [merged, setMerged] = useState<string[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!chars) {
+      setMerged([]);
+      setErr(null);
+      setLoading(false);
+      return;
+    }
+    let cancelled = false;
+    setLoading(true);
+    setErr(null);
+    void fetchKanjiShapeMerged(chars)
+      .then((m) => {
+        if (!cancelled) setMerged(m);
+      })
+      .catch((e: Error) => {
+        if (!cancelled) setErr(e.message);
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [chars]);
+
+  const stored = props.entry.radicalComponents;
+  const suggestion = normalizeRadicalsForStorage(chars, merged);
+  const arraysEqual = (a?: string[], b?: string[]) =>
+    !!a && !!b && a.length === b.length && a.every((x, i) => x === b[i]);
+
+  if (!chars) return null;
+
+  return (
+    <>
+      <dt>Shape parts</dt>
+      <dd className="modal-shape-dd">
+        {stored?.length ? (
+          <div className="modal-shape-row">
+            {stored.map((p) => (
+              <span key={p} className="mini-tag radical-shape mincho" title="KRAD primitive">
+                {p}
+              </span>
+            ))}
+          </div>
+        ) : (
+          <p className="modal-meta">Nothing saved yet — use the suggestion below.</p>
+        )}
+        {loading ? <p className="modal-meta">Loading KRAD lookup…</p> : null}
+        {err ? <p className="modal-meta">Could not load shapes ({err}). Is the local API running?</p> : null}
+        {!loading && suggestion?.length ? (
+          <>
+            <p className="modal-meta">Suggested from KRADFILE-u (EDRDG):</p>
+            <div className="modal-shape-row">
+              {suggestion.map((p) => (
+                <span key={p} className="mini-tag radical-shape radical-shape-suggested mincho">
+                  {p}
+                </span>
+              ))}
+            </div>
+            {!arraysEqual(stored, suggestion) ? (
+              <button
+                type="button"
+                className="btn ghost"
+                style={{ marginTop: "0.5rem" }}
+                onClick={() => updateKanji(props.entry.id, { radicalComponents: suggestion })}
+              >
+                Save suggested shapes to entry
+              </button>
+            ) : (
+              <p className="modal-meta">Matches saved shapes.</p>
+            )}
+          </>
+        ) : !loading && !err && chars && !stored?.length ? (
+          <p className="modal-meta">
+            No KRAD decomposition beyond the character itself (common for simple graphs).
+          </p>
+        ) : null}
+        <p className="modal-meta" style={{ marginTop: "0.65rem" }}>
+          Source: bundled <code>kradfile-u.gz</code> —{" "}
+          <a href="https://www.edrdg.org/krad/kradinf.html" target="_blank" rel="noopener noreferrer">
+            EDRDG KRADFILE
+          </a>{" "}
+          (CC BY-SA).
+        </p>
+      </dd>
+    </>
+  );
+}
+
 function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => void }) {
+  const { store } = useAppStore();
+
+  const resolvedTarget = useMemo((): DetailTarget | null => {
+    if (!props.target) return null;
+    if (props.target.kind === "kanji") {
+      const fresh = store.kanji.find((k) => k.id === props.target.entry.id);
+      return { kind: "kanji", entry: fresh ?? props.target.entry };
+    }
+    const fresh = store.vocabulary.find((v) => v.id === props.target.entry.id);
+    return { kind: "vocabulary", entry: fresh ?? props.target.entry };
+  }, [props.target, store.kanji, store.vocabulary]);
+
   useEffect(() => {
     if (!props.target) return;
     const h = (e: KeyboardEvent) => {
@@ -191,16 +300,17 @@ function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => v
     return () => window.removeEventListener("keydown", h);
   }, [props.target, props.onClose]);
 
-  if (!props.target) return null;
+  if (!props.target || !resolvedTarget) return null;
 
-  const j = props.target.entry.jisho;
+  const target = resolvedTarget;
+  const j = target.entry.jisho;
 
   const headline =
-    props.target.kind === "kanji"
-      ? props.target.entry.chars || props.target.entry.readings || props.target.entry.meaning
-      : props.target.entry.word || props.target.entry.reading || props.target.entry.meaning;
+    target.kind === "kanji"
+      ? target.entry.chars || target.entry.readings || target.entry.meaning
+      : target.entry.word || target.entry.reading || target.entry.meaning;
 
-  const passageTitle = props.target.entry.sourcePassageTitle?.trim();
+  const passageTitle = target.entry.sourcePassageTitle?.trim();
 
   return (
     <div
@@ -212,7 +322,10 @@ function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => v
         if (e.target === e.currentTarget) props.onClose();
       }}
     >
-      <div className="modal-panel" onClick={(e) => e.stopPropagation()}>
+      <div
+        className={`modal-panel${target.kind === "kanji" ? " modal-panel-kanji" : ""}`}
+        onClick={(e) => e.stopPropagation()}
+      >
         <header className="modal-head">
           <h2 className="modal-title mincho">{headline || "—"}</h2>
           <button type="button" className="btn ghost modal-close" onClick={props.onClose} aria-label="Close">
@@ -222,18 +335,19 @@ function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => v
         <div className="modal-body">
           <section className="modal-section">
             <h3 className="modal-kicker">Your entry</h3>
-            {props.target.kind === "kanji" ? (
+            {target.kind === "kanji" ? (
               <dl className="modal-dl">
                 <dt>Kanji</dt>
-                <dd className="mincho">{props.target.entry.chars || "—"}</dd>
+                <dd className="mincho">{target.entry.chars || "—"}</dd>
                 <dt>Reading</dt>
-                <dd>{props.target.entry.readings || "—"}</dd>
+                <dd>{target.entry.readings || "—"}</dd>
                 <dt>Meaning</dt>
-                <dd>{props.target.entry.meaning || "—"}</dd>
-                {props.target.entry.notes ? (
+                <dd>{target.entry.meaning || "—"}</dd>
+                <KanjiShapePanel entry={target.entry} />
+                {target.entry.notes ? (
                   <>
                     <dt>Notes</dt>
-                    <dd>{props.target.entry.notes}</dd>
+                    <dd>{target.entry.notes}</dd>
                   </>
                 ) : null}
                 {passageTitle ? (
@@ -246,15 +360,15 @@ function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => v
             ) : (
               <dl className="modal-dl">
                 <dt>Word</dt>
-                <dd className="mincho">{props.target.entry.word || "—"}</dd>
+                <dd className="mincho">{target.entry.word || "—"}</dd>
                 <dt>Reading</dt>
-                <dd>{props.target.entry.reading || "—"}</dd>
+                <dd>{target.entry.reading || "—"}</dd>
                 <dt>Meaning</dt>
-                <dd>{props.target.entry.meaning || "—"}</dd>
-                {props.target.entry.notes ? (
+                <dd>{target.entry.meaning || "—"}</dd>
+                {target.entry.notes ? (
                   <>
                     <dt>Notes</dt>
-                    <dd>{props.target.entry.notes}</dd>
+                    <dd>{target.entry.notes}</dd>
                   </>
                 ) : null}
                 {passageTitle ? (
@@ -469,15 +583,24 @@ function KanjiForm() {
     });
   }
 
-  function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!chars.trim() && !meaning.trim()) return;
+    const ch = chars.trim();
+    let radicalComponents: string[] | undefined;
+    try {
+      const merged = await fetchKanjiShapeMerged(ch);
+      radicalComponents = normalizeRadicalsForStorage(ch, merged);
+    } catch {
+      /* shapes are optional — ignore lookup failures */
+    }
     addKanji({
-      chars: chars.trim(),
+      chars: ch,
       readings: readings.trim(),
       meaning: meaning.trim(),
       notes: notes.trim(),
       jisho: jishoSnapshot,
+      radicalComponents,
     });
     setChars("");
     setReadings("");
@@ -544,7 +667,14 @@ function kanjiActions(
         className="btn ghost"
         title="Kanji · readings · meaning"
         onClick={() =>
-          copyLines([k.chars, k.readings ? `reading: ${k.readings}` : "", k.meaning].filter(Boolean))
+          copyLines(
+            [
+              k.chars,
+              k.readings ? `reading: ${k.readings}` : "",
+              k.radicalComponents?.length ? `shapes: ${k.radicalComponents.join(" ")}` : "",
+              k.meaning,
+            ].filter(Boolean),
+          )
         }
       >
         Copy all
@@ -591,6 +721,12 @@ function KanjiPanel(props: {
             <div className="big mincho">{k.chars || "—"}</div>
             <div className="meta">{k.readings || "\u00a0"}</div>
             <div className="meaning">{k.meaning || "(no meaning yet)"}</div>
+            {k.radicalComponents?.length ? (
+              <div className="kanji-shape-preview mincho" title="KRAD shape primitives">
+                {k.radicalComponents.slice(0, 10).join(" · ")}
+                {k.radicalComponents.length > 10 ? "…" : ""}
+              </div>
+            ) : null}
             {k.jisho || k.sourcePassageTitle ? (
               <div className="entry-mini-tags">
                 {k.sourcePassageTitle ? (
@@ -936,6 +1072,15 @@ function dueBack(c: DueCard, showRomaji: boolean): ReactNode {
       <div className="study-reading">{reading || "(no reading saved)"}</div>
       {romajiLine ? <div className="study-romaji">{romajiLine}</div> : null}
       <div className="study-back">{c.entry.meaning || "(no meaning saved)"}</div>
+      {c.kind === "kanji" && c.entry.radicalComponents?.length ? (
+        <div className="study-shapes" aria-label="Shape parts (KRAD)">
+          {c.entry.radicalComponents.map((p) => (
+            <span key={p} className="study-shape mincho">
+              {p}
+            </span>
+          ))}
+        </div>
+      ) : null}
       {passage ? (
         <div className="small-hint study-passage-hint">
           Reader passage · {passage}

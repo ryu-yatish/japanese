@@ -44,6 +44,11 @@ export interface KanjiEntry {
   sourcePassageTitle?: string;
   /** Full Jisho record when added via dictionary lookup */
   jisho?: JishoWordSnapshot;
+  /**
+   * Shape primitives from KRADFILE-u (EDRDG): visual components for remembering the kanji.
+   * Omitted when the file only lists the character itself as its sole part.
+   */
+  radicalComponents?: string[];
 }
 
 export interface VocabEntry {

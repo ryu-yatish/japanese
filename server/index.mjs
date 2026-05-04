@@ -10,9 +10,11 @@ import {
   writePassagesAtomic,
   ensurePassagesFile,
 } from "./passages-store.mjs";
+import { getKradMap } from "./krad.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
+const kradMap = getKradMap(root);
 const dataDir = path.join(root, "data");
 const dataFile = path.join(dataDir, "store.json");
 
@@ -59,6 +61,7 @@ app.get("/api", (_req, res) => {
       "PUT  /api/passages",
       "POST /api/ai/analyze-passage  body: { text, modelTier?: flash|pro }",
       "GET  /api/jisho?q=<word>  (proxies jisho.org)",
+      "GET  /api/kanji-components?chars=<utf8>  (KRADFILE-u shapes; local data/)",
     ],
     note: "Gemini via @google/genai (Vertex enterprise): GOOGLE_APPLICATION_CREDENTIALS + GOOGLE_CLOUD_PROJECT (or project_id in key JSON), Vertex AI API enabled, SA needs aiplatform.user; optional VERTEX_LOCATION or GOOGLE_CLOUD_LOCATION (default us-central1), VERTEX_MODEL_*, VERTEX_MAX_OUTPUT_TOKENS_*, GOOGLE_GENAI_API_VERSION (default v1).",
   });
@@ -153,8 +156,57 @@ async function jishoProxy(req, res) {
 app.get("/api/jisho", jishoProxy);
 app.get("/api/jisho/", jishoProxy);
 
+/**
+ * Kanji shape primitives from bundled KRADFILE-u (EDRDG).
+ * Query: chars — one or more Unicode graphemes (spread codepoints).
+ */
+function kanjiComponentsHandler(req, res) {
+  const raw =
+    typeof req.query.chars === "string"
+      ? req.query.chars.trim()
+      : typeof req.query.c === "string"
+        ? req.query.c.trim()
+        : "";
+  if (!raw) {
+    res.status(400).json({
+      error: "Missing chars",
+      hint: "Use /api/kanji-components?chars=漢 — UTF-8 kanji string.",
+    });
+    return;
+  }
+  if (raw.length > 48) {
+    res.status(400).json({ error: "chars too long (max 48)" });
+    return;
+  }
+  const graphemes = [...raw];
+  /** @type {{ literal: string; components: string[] }[]} */
+  const perChar = [];
+  const merged = [];
+  const seen = new Set();
+  for (const literal of graphemes) {
+    const parts = kradMap.get(literal);
+    if (!parts?.length) continue;
+    perChar.push({ literal, components: parts });
+    for (const p of parts) {
+      if (!seen.has(p)) {
+        seen.add(p);
+        merged.push(p);
+      }
+    }
+  }
+  res.json({
+    query: raw,
+    graphemes: perChar,
+    merged,
+    source: "kradfile-u · EDRDG (CC BY-SA); see data/KRAD-ATTRIBUTION.txt",
+  });
+}
+
+app.get("/api/kanji-components", kanjiComponentsHandler);
+app.get("/api/kanji-components/", kanjiComponentsHandler);
+
 const PORT = 3847;
 app.listen(PORT, "127.0.0.1", () => {
   console.log(`Local API http://127.0.0.1:${PORT}`);
-  console.log(`  + passages GET/PUT  ·  POST /api/ai/analyze-passage`);
+  console.log(`  + passages GET/PUT  ·  POST /api/ai/analyze-passage  ·  GET /api/kanji-components`);
 });

@@ -885,6 +885,53 @@ table.data th {
   margin-top: -0.15rem;
 }
 
+.study-shapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: center;
+  margin-top: 0.45rem;
+}
+
+.study-shape {
+  font-size: 1.05rem;
+  padding: 0.15rem 0.35rem;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border));
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--ink);
+}
+
+.kanji-shape-preview {
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+  line-height: 1.35;
+}
+
+.modal-shape-dd {
+  margin: 0;
+}
+
+.modal-shape-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.25rem 0 0;
+}
+
+.mini-tag.radical-shape {
+  font-size: 0.72rem;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+  color: var(--accent-ink);
+}
+
+.mini-tag.radical-shape-suggested {
+  opacity: 0.92;
+  border-style: dashed;
+}
+
 .study-back {
   font-size: 1.05rem;
 }
@@ -1025,6 +1072,114 @@ tr.data-row-clickable:hover td {
   border: 1px solid var(--border);
   background: var(--surface-elevated);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* Kanji entry modal — larger type (~2× base); shape primitives emphasized further */
+.modal-panel-kanji {
+  max-width: min(96vw, 52rem);
+}
+
+.modal-panel-kanji .modal-head {
+  padding: 1.15rem 1.15rem 0.85rem;
+}
+
+.modal-panel-kanji .modal-title {
+  font-size: clamp(2.2rem, 5.5vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.modal-panel-kanji .modal-close {
+  font-size: 1.05rem;
+}
+
+.modal-panel-kanji .modal-body {
+  padding: 1.15rem 1.15rem 1.5rem;
+}
+
+.modal-panel-kanji .modal-kicker {
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.modal-panel-kanji .modal-subhead {
+  font-size: 1.28rem;
+}
+
+.modal-panel-kanji .modal-section + .modal-section {
+  margin-top: 1.5rem;
+}
+
+.modal-panel-kanji .modal-dl {
+  font-size: 1.72rem;
+  grid-template-columns: minmax(8.5rem, 11rem) 1fr;
+  gap: 0.45rem 0.85rem;
+  line-height: 1.45;
+}
+
+.modal-panel-kanji .modal-dl dt {
+  font-size: 0.92em;
+}
+
+.modal-panel-kanji .modal-meta {
+  font-size: 1.38rem;
+  line-height: 1.45;
+}
+
+.modal-panel-kanji .modal-empty {
+  font-size: 1.45rem;
+  line-height: 1.45;
+}
+
+.modal-panel-kanji .modal-jlpt-line {
+  font-size: 1.72rem;
+}
+
+.modal-panel-kanji .modal-jlpt-line strong {
+  font-size: 1.05rem;
+}
+
+.modal-panel-kanji .tag-pill {
+  font-size: 1.18rem;
+  padding: 0.3rem 0.62rem;
+}
+
+.modal-panel-kanji .modal-forms ul {
+  font-size: 1.65rem;
+}
+
+.modal-panel-kanji .sense-pos,
+.modal-panel-kanji .sense-extra {
+  font-size: 1.28rem;
+}
+
+.modal-panel-kanji .sense-defs {
+  font-size: 1.62rem;
+}
+
+.modal-panel-kanji .sense-links a {
+  font-size: 1.28rem;
+}
+
+.modal-panel-kanji .modal-shape-row {
+  gap: 0.55rem;
+  margin-top: 0.5rem;
+}
+
+.modal-panel-kanji .mini-tag.radical-shape,
+.modal-panel-kanji .mini-tag.radical-shape-suggested {
+  font-size: clamp(2.35rem, 6vw, 3.2rem);
+  padding: 0.42rem 0.75rem;
+  border-radius: 12px;
+  line-height: 1.05;
+}
+
+.modal-panel-kanji .btn {
+  font-size: 1.12rem;
+}
+
+.modal-panel-kanji code {
+  font-size: 0.9em;
 }
 
 .modal-head {

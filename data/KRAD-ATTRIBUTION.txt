@@ -1,0 +1,12 @@
+KRADFILE-u (UTF-8 Unicode variant)
+==================================
+Bundled file: kradfile-u.gz
+
+Source: Electronic Dictionary Research and Development Group (EDRDG)
+        http://ftp.edrdg.org/pub/Nihongo/kradfile-u.gz
+
+Description: maps each kanji to visual primitive components used for
+radical-style decomposition (learning shapes), not stroke order.
+
+Licence: Creative Commons Attribution-ShareAlike Licence — see
+https://www.edrdg.org/edrdg/licence.html
