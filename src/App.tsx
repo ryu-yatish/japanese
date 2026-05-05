@@ -182,9 +182,47 @@ function jishoBrowseUrl(slug: string): string {
   return `https://jisho.org/word/${encodeURIComponent(slug)}`;
 }
 
-function KanjiShapePanel(props: { entry: KanjiEntry }) {
-  const { updateKanji } = useAppStore();
-  const chars = props.entry.chars.trim();
+function jishoQueryFromDetail(kind: DetailTarget["kind"], entry: KanjiEntry | VocabEntry): string {
+  if (kind === "kanji") {
+    const k = entry as KanjiEntry;
+    return k.chars.trim() || k.readings.trim();
+  }
+  const v = entry as VocabEntry;
+  return v.word.trim() || v.reading.trim();
+}
+
+function mergeJishoPickIntoKanji(existing: KanjiEntry, pick: JishoPick): Partial<Omit<KanjiEntry, "id" | "createdAt">> {
+  return {
+    jisho: pick.snapshot,
+    readings: existing.readings.trim() ? existing.readings : pick.reading,
+    meaning:
+      existing.meaning.trim()
+        ? existing.meaning
+        : !pick.meaning || pick.meaning === "—"
+          ? existing.meaning
+          : pick.meaning,
+  };
+}
+
+function mergeJishoPickIntoVocab(existing: VocabEntry, pick: JishoPick): Partial<Omit<VocabEntry, "id" | "createdAt">> {
+  return {
+    jisho: pick.snapshot,
+    reading: existing.reading.trim() ? existing.reading : pick.reading,
+    meaning:
+      existing.meaning.trim()
+        ? existing.meaning
+        : !pick.meaning || pick.meaning === "—"
+          ? existing.meaning
+          : pick.meaning,
+  };
+}
+
+function ShapePartsPanel(props: {
+  surface: string;
+  stored?: string[];
+  onSaveSuggested: (radicalComponents: string[]) => void;
+}) {
+  const chars = props.surface.trim();
   const [merged, setMerged] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -214,7 +252,7 @@ function KanjiShapePanel(props: { entry: KanjiEntry }) {
     };
   }, [chars]);
 
-  const stored = props.entry.radicalComponents;
+  const stored = props.stored;
   const suggestion = normalizeRadicalsForStorage(chars, merged);
   const arraysEqual = (a?: string[], b?: string[]) =>
     !!a && !!b && a.length === b.length && a.every((x, i) => x === b[i]);
@@ -253,7 +291,7 @@ function KanjiShapePanel(props: { entry: KanjiEntry }) {
                 type="button"
                 className="btn ghost"
                 style={{ marginTop: "0.5rem" }}
-                onClick={() => updateKanji(props.entry.id, { radicalComponents: suggestion })}
+                onClick={() => props.onSaveSuggested(suggestion)}
               >
                 Save suggested shapes to entry
               </button>
@@ -266,30 +304,36 @@ function KanjiShapePanel(props: { entry: KanjiEntry }) {
             No KRAD decomposition beyond the character itself (common for simple graphs).
           </p>
         ) : null}
-        <p className="modal-meta" style={{ marginTop: "0.65rem" }}>
-          Source: bundled <code>kradfile-u.gz</code> —{" "}
-          <a href="https://www.edrdg.org/krad/kradinf.html" target="_blank" rel="noopener noreferrer">
-            EDRDG KRADFILE
-          </a>{" "}
-          (CC BY-SA).
-        </p>
       </dd>
     </>
   );
 }
 
 function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => void }) {
-  const { store } = useAppStore();
+  const { store, updateKanji, updateVocab } = useAppStore();
+  const [jishoFetchLoading, setJishoFetchLoading] = useState(false);
+  const [jishoFetchErr, setJishoFetchErr] = useState<string | null>(null);
+  const [jishoFetchHits, setJishoFetchHits] = useState<JishoPick[]>([]);
 
   const resolvedTarget = useMemo((): DetailTarget | null => {
-    if (!props.target) return null;
-    if (props.target.kind === "kanji") {
-      const fresh = store.kanji.find((k) => k.id === props.target.entry.id);
-      return { kind: "kanji", entry: fresh ?? props.target.entry };
+    const raw = props.target;
+    if (!raw) return null;
+    if (raw.kind === "kanji") {
+      const fresh = store.kanji.find((k) => k.id === raw.entry.id);
+      return { kind: "kanji", entry: fresh ?? raw.entry };
     }
-    const fresh = store.vocabulary.find((v) => v.id === props.target.entry.id);
-    return { kind: "vocabulary", entry: fresh ?? props.target.entry };
+    const fresh = store.vocabulary.find((v) => v.id === raw.entry.id);
+    return { kind: "vocabulary", entry: fresh ?? raw.entry };
   }, [props.target, store.kanji, store.vocabulary]);
+
+  const jishoFetchQuery =
+    resolvedTarget && !resolvedTarget.entry.jisho ? jishoQueryFromDetail(resolvedTarget.kind, resolvedTarget.entry) : "";
+
+  useEffect(() => {
+    setJishoFetchHits([]);
+    setJishoFetchErr(null);
+    setJishoFetchLoading(false);
+  }, [props.target?.kind, props.target?.entry.id]);
 
   useEffect(() => {
     if (!props.target) return;
@@ -299,6 +343,41 @@ function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => v
     window.addEventListener("keydown", h);
     return () => window.removeEventListener("keydown", h);
   }, [props.target, props.onClose]);
+
+  async function fetchJishoMatches() {
+    if (!resolvedTarget || resolvedTarget.entry.jisho) return;
+    const q = jishoQueryFromDetail(resolvedTarget.kind, resolvedTarget.entry).trim();
+    if (!q) {
+      setJishoFetchErr("Add kanji/word or a reading first so there is something to search for.");
+      return;
+    }
+    setJishoFetchLoading(true);
+    setJishoFetchErr(null);
+    setJishoFetchHits([]);
+    try {
+      const hits = await searchJisho(q);
+      if (!hits.length) {
+        setJishoFetchErr(`No matches on Jisho for “${q}”.`);
+        return;
+      }
+      if (hits.length === 1) {
+        applyJishoPickResolved(resolvedTarget, hits[0]!);
+      } else {
+        setJishoFetchHits(hits);
+      }
+    } catch (e) {
+      setJishoFetchErr(e instanceof Error ? e.message : String(e));
+    } finally {
+      setJishoFetchLoading(false);
+    }
+  }
+
+  function applyJishoPickResolved(t: DetailTarget, pick: JishoPick) {
+    setJishoFetchHits([]);
+    setJishoFetchErr(null);
+    if (t.kind === "kanji") updateKanji(t.entry.id, mergeJishoPickIntoKanji(t.entry, pick));
+    else updateVocab(t.entry.id, mergeJishoPickIntoVocab(t.entry, pick));
+  }
 
   if (!props.target || !resolvedTarget) return null;
 
@@ -311,199 +390,254 @@ function EntryDetailModal(props: { target: DetailTarget | null; onClose: () => v
       : target.entry.word || target.entry.reading || target.entry.meaning;
 
   const passageTitle = target.entry.sourcePassageTitle?.trim();
+  const primaryReading = target.kind === "kanji" ? target.entry.readings : target.entry.reading;
+  const shapeSurface = target.kind === "kanji" ? target.entry.chars : target.entry.word;
+  const showShapeSection = Boolean(shapeSurface.trim());
 
   return (
     <div
       className="modal-backdrop"
       role="dialog"
       aria-modal="true"
-      aria-label="Entry details"
+      aria-labelledby="modal-entry-headline"
       onClick={(e) => {
         if (e.target === e.currentTarget) props.onClose();
       }}
     >
       <div
-        className={`modal-panel${target.kind === "kanji" ? " modal-panel-kanji" : ""}`}
+        className={`modal-panel modal-panel-wide${target.kind === "kanji" ? " modal-panel-kanji" : ""}`}
         onClick={(e) => e.stopPropagation()}
       >
         <header className="modal-head">
-          <h2 className="modal-title mincho">{headline || "—"}</h2>
+          <p className="modal-head-meta">
+            <span className="modal-head-type">{target.kind === "kanji" ? "Kanji" : "Vocabulary"}</span>
+          </p>
           <button type="button" className="btn ghost modal-close" onClick={props.onClose} aria-label="Close">
             Close
           </button>
         </header>
-        <div className="modal-body">
-          <section className="modal-section">
-            <h3 className="modal-kicker">Your entry</h3>
-            {target.kind === "kanji" ? (
-              <dl className="modal-dl">
-                <dt>Kanji</dt>
-                <dd className="mincho">{target.entry.chars || "—"}</dd>
-                <dt>Reading</dt>
-                <dd>{target.entry.readings || "—"}</dd>
-                <dt>Meaning</dt>
-                <dd>{target.entry.meaning || "—"}</dd>
-                <KanjiShapePanel entry={target.entry} />
-                {target.entry.notes ? (
-                  <>
-                    <dt>Notes</dt>
-                    <dd>{target.entry.notes}</dd>
-                  </>
-                ) : null}
-                {passageTitle ? (
-                  <>
-                    <dt>Reader passage</dt>
-                    <dd>{passageTitle}</dd>
-                  </>
-                ) : null}
-              </dl>
-            ) : (
-              <dl className="modal-dl">
-                <dt>Word</dt>
-                <dd className="mincho">{target.entry.word || "—"}</dd>
-                <dt>Reading</dt>
-                <dd>{target.entry.reading || "—"}</dd>
-                <dt>Meaning</dt>
-                <dd>{target.entry.meaning || "—"}</dd>
-                {target.entry.notes ? (
-                  <>
-                    <dt>Notes</dt>
-                    <dd>{target.entry.notes}</dd>
-                  </>
-                ) : null}
-                {passageTitle ? (
-                  <>
-                    <dt>Reader passage</dt>
-                    <dd>{passageTitle}</dd>
-                  </>
-                ) : null}
-              </dl>
-            )}
-          </section>
-
-          {!j ? (
-            <p className="modal-empty">
-              No saved Jisho snapshot for this row. Pick the word from <strong>Dictionary lookup</strong> when
-              adding next time to attach tags, JLPT, senses, and more.
-            </p>
-          ) : (
-            <section className="modal-section">
-              <h3 className="modal-kicker">Saved Jisho snapshot</h3>
-              <p className="modal-jlpt-line">
-                <strong>JLPT</strong>{" "}
-                {j.jlpt.length > 0 ? (
-                  j.jlpt.map((x) => x.replace(/^jlpt-n(\d)$/i, "N$1")).join(" · ")
-                ) : (
-                  <>— <span className="modal-meta">(many Jisho entries omit JLPT; data lives under entry.jisho.jlpt)</span></>
-                )}
-              </p>
-              <div className="modal-tag-row">
-                {j.is_common ? (
-                  <span className="tag-pill tag-common">
-                    common word
-                  </span>
-                ) : null}
-                {j.jlpt.map((x) => (
-                  <span key={x} className="tag-pill tag-jlpt">
-                    {x.replace(/^jlpt-n(\d)$/i, "N$1")}
-                  </span>
-                ))}
-                {j.tags.map((x) => (
-                  <span key={x} className="tag-pill tag-soft">
-                    {x}
-                  </span>
-                ))}
-              </div>
-              <p className="modal-meta">
-                <strong>slug</strong> {j.slug}
-              </p>
-              {j.japanese.length > 1 ? (
-                <div className="modal-forms">
-                  <h4 className="modal-subhead">Spellings</h4>
-                  <ul>
-                    {j.japanese.map((f, i) => (
-                      <li key={i} className="mincho">
-                        {f.word ?? f.reading}
-                        {f.word ? <span className="modal-meta"> · {f.reading}</span> : null}
-                      </li>
-                    ))}
-                  </ul>
+        <div className="modal-body modal-body-split">
+          <div className="modal-detail-split">
+            <div className="modal-detail-main">
+              <h2 id="modal-entry-headline" className="modal-hero-display mincho" lang="ja">
+                {headline || "—"}
+              </h2>
+              {primaryReading?.trim() ? (
+                <p className="modal-hero-reading">{primaryReading}</p>
+              ) : (
+                <p className="modal-hero-reading modal-hero-reading-empty">No reading saved</p>
+              )}
+              <div className="modal-hero-meaning">{target.entry.meaning || "—"}</div>
+              {j ? (
+                <div className="modal-quick-tags modal-tag-row">
+                  {j.jlpt.slice(0, 6).map((x) => (
+                    <span key={x} className="tag-pill tag-jlpt">
+                      {x.replace(/^jlpt-n(\d)$/i, "N$1")}
+                    </span>
+                  ))}
+                  {j.is_common ? (
+                    <span className="tag-pill tag-common">common word</span>
+                  ) : null}
                 </div>
               ) : null}
+            </div>
 
-              <div className="modal-senses">
-                <h4 className="modal-subhead">Senses</h4>
-                {j.senses.length === 0 ? (
-                  <p className="modal-meta">(none in snapshot)</p>
-                ) : (
-                  <ol className="sense-list">
-                    {j.senses.map((s, si) => (
-                      <li key={si} className="sense-block">
-                        {s.parts_of_speech.length > 0 ? (
-                          <p className="sense-pos">{s.parts_of_speech.join(" · ")}</p>
-                        ) : null}
-                        <ul className="sense-defs">
-                          {s.english_definitions.map((d, di) => (
-                            <li key={di}>{d}</li>
-                          ))}
-                        </ul>
-                        {s.see_also.length > 0 ? (
-                          <p className="sense-extra">
-                            <span className="sense-label">see also</span> {s.see_also.join(", ")}
-                          </p>
-                        ) : null}
-                        {s.antonyms.length > 0 ? (
-                          <p className="sense-extra">
-                            <span className="sense-label">antonyms</span> {s.antonyms.join(", ")}
-                          </p>
-                        ) : null}
-                        {s.restrictions.length > 0 ? (
-                          <p className="sense-extra">
-                            <span className="sense-label">restrictions</span> {s.restrictions.join(", ")}
-                          </p>
-                        ) : null}
-                        {s.tags.length > 0 ? (
-                          <p className="sense-extra">
-                            <span className="sense-label">tags</span> {s.tags.join(", ")}
-                          </p>
-                        ) : null}
-                        {s.info.length > 0 ? (
-                          <p className="sense-extra">
-                            <span className="sense-label">info</span> {s.info.join(" · ")}
-                          </p>
-                        ) : null}
-                        {s.links.length > 0 ? (
-                          <p className="sense-links">
-                            {s.links.map((l, li) => (
-                              <a key={li} href={l.url} target="_blank" rel="noopener noreferrer">
-                                {l.text}
-                              </a>
-                            ))}
-                          </p>
-                        ) : null}
-                      </li>
-                    ))}
-                  </ol>
-                )}
-              </div>
+            <div className="modal-detail-side">
+              {showShapeSection ? (
+                <section className="modal-side-section modal-side-shapes">
+                  <h3 className="modal-side-kicker">Shape components</h3>
+                  <dl className="modal-dl modal-dl-shape">
+                    <ShapePartsPanel
+                      surface={shapeSurface}
+                      stored={target.entry.radicalComponents}
+                      onSaveSuggested={(radicalComponents) =>
+                        target.kind === "kanji"
+                          ? updateKanji(target.entry.id, { radicalComponents })
+                          : updateVocab(target.entry.id, { radicalComponents })
+                      }
+                    />
+                  </dl>
+                </section>
+              ) : null}
 
-              <p className="modal-meta">
-                <strong>Attribution</strong>{" "}
-                {[
-                  j.attribution.jmdict ? "JMdict" : null,
-                  j.attribution.jmnedict ? "JMnedict" : null,
-                  j.attribution.dbpedia ? "DBpedia" : null,
-                ]
-                  .filter(Boolean)
-                  .join(", ") || "—"}
-              </p>
-              <p className="modal-footer-actions">
-                <a className="btn ghost" href={jishoBrowseUrl(j.slug)} target="_blank" rel="noopener noreferrer">
-                  Open on Jisho
-                </a>
-              </p>
-            </section>
-          )}
+              {(target.entry.notes.trim() || passageTitle) ? (
+                <section className="modal-side-section">
+                  <h3 className="modal-side-kicker">Notes &amp; source</h3>
+                  <dl className="modal-dl modal-dl-notes">
+                    {target.entry.notes.trim() ? (
+                      <>
+                        <dt>Notes</dt>
+                        <dd>{target.entry.notes}</dd>
+                      </>
+                    ) : null}
+                    {passageTitle ? (
+                      <>
+                        <dt>Reader passage</dt>
+                        <dd>{passageTitle}</dd>
+                      </>
+                    ) : null}
+                  </dl>
+                </section>
+              ) : null}
+
+              {!j ? (
+                <section className="modal-side-section modal-side-secondary">
+                  <h3 className="modal-side-kicker">Dictionary (Jisho)</h3>
+                  <p className="modal-empty modal-empty-strong">
+                    No dictionary snapshot linked yet — fetch to store JLPT, tags, senses, and a slug.
+                  </p>
+                  <div className="modal-footer-actions">
+                    <button
+                      type="button"
+                      className="btn primary"
+                      disabled={jishoFetchLoading || !jishoFetchQuery}
+                      title={
+                        jishoFetchQuery
+                          ? "Search via /api/jisho and save the first match (or pick from a list)."
+                          : "Enter kanji/word or reading on this row before fetching."
+                      }
+                      onClick={() => void fetchJishoMatches()}
+                    >
+                      {jishoFetchLoading ? "Searching Jisho…" : "Fetch from Jisho"}
+                    </button>
+                  </div>
+                  {!jishoFetchQuery ? (
+                    <p className="modal-meta">Save kanji/word or a reading first, then run the lookup.</p>
+                  ) : null}
+                  {jishoFetchErr ? <p className="modal-meta">{jishoFetchErr}</p> : null}
+                  {jishoFetchHits.length > 1 ? (
+                    <>
+                      <p className="modal-meta modal-meta-strong">
+                        Multiple matches — tap the row you mean:
+                      </p>
+                      <div className="jisho-hits modal-jisho-hits-side">
+                        {jishoFetchHits.map((p, i) => (
+                          <button
+                            key={`${p.snapshot.slug}:${i}`}
+                            type="button"
+                            className="jisho-chip"
+                            onClick={() => {
+                              const t = resolvedTarget;
+                              if (!t) return;
+                              applyJishoPickResolved(t, p);
+                            }}
+                          >
+                            <span className="mincho">{p.word}</span>
+                            <span className="chip-reading">{p.reading}</span>
+                            <span className="chip-reading">{p.meaning}</span>
+                          </button>
+                        ))}
+                      </div>
+                    </>
+                  ) : null}
+                  <p className="modal-meta">
+                    Matches what <strong>Dictionary lookup</strong> saves when adding a row — needs network access.
+                  </p>
+                </section>
+              ) : (
+                <section className="modal-side-section modal-side-secondary">
+                  <div className="modal-side-heading-row">
+                    <h3 className="modal-side-kicker modal-side-kicker-inline">Jisho snapshot</h3>
+                    <a className="btn ghost modal-side-ext-link" href={jishoBrowseUrl(j.slug)} target="_blank" rel="noopener noreferrer">
+                      Open on Jisho
+                    </a>
+                  </div>
+                  {j.tags.length > 0 ? (
+                    <div className="modal-tag-row">
+                      {j.tags.slice(0, 14).map((x) => (
+                        <span key={x} className="tag-pill tag-soft">
+                          {x}
+                        </span>
+                      ))}
+                    </div>
+                  ) : null}
+                  <p className="modal-meta slug-line">
+                    <span className="slug-label">Slug</span> <code>{j.slug}</code>
+                  </p>
+                  {j.japanese.length > 1 ? (
+                    <div className="modal-forms">
+                      <h4 className="modal-subhead">Spellings</h4>
+                      <ul>
+                        {j.japanese.map((f, i) => (
+                          <li key={i} className="mincho">
+                            {f.word ?? f.reading}
+                            {f.word ? <span className="modal-meta"> · {f.reading}</span> : null}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
+
+                  <div className="modal-senses">
+                    <h4 className="modal-subhead">Senses</h4>
+                    {j.senses.length === 0 ? (
+                      <p className="modal-meta">(none in snapshot)</p>
+                    ) : (
+                      <ol className="sense-list">
+                        {j.senses.map((s, si) => (
+                          <li key={si} className="sense-block">
+                            {s.parts_of_speech.length > 0 ? (
+                              <p className="sense-pos">{s.parts_of_speech.join(" · ")}</p>
+                            ) : null}
+                            <ul className="sense-defs">
+                              {s.english_definitions.map((d, di) => (
+                                <li key={di}>{d}</li>
+                              ))}
+                            </ul>
+                            {s.see_also.length > 0 ? (
+                              <p className="sense-extra">
+                                <span className="sense-label">see also</span> {s.see_also.join(", ")}
+                              </p>
+                            ) : null}
+                            {s.antonyms.length > 0 ? (
+                              <p className="sense-extra">
+                                <span className="sense-label">antonyms</span> {s.antonyms.join(", ")}
+                              </p>
+                            ) : null}
+                            {s.restrictions.length > 0 ? (
+                              <p className="sense-extra">
+                                <span className="sense-label">restrictions</span> {s.restrictions.join(", ")}
+                              </p>
+                            ) : null}
+                            {s.tags.length > 0 ? (
+                              <p className="sense-extra">
+                                <span className="sense-label">tags</span> {s.tags.join(", ")}
+                              </p>
+                            ) : null}
+                            {s.info.length > 0 ? (
+                              <p className="sense-extra">
+                                <span className="sense-label">info</span> {s.info.join(" · ")}
+                              </p>
+                            ) : null}
+                            {s.links.length > 0 ? (
+                              <p className="sense-links">
+                                {s.links.map((l, li) => (
+                                  <a key={li} href={l.url} target="_blank" rel="noopener noreferrer">
+                                    {l.text}
+                                  </a>
+                                ))}
+                              </p>
+                            ) : null}
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                  </div>
+
+                  <p className="modal-meta attribution-footer">
+                    <strong>Sources</strong>{" "}
+                    {[
+                      j.attribution.jmdict ? "JMdict" : null,
+                      j.attribution.jmnedict ? "JMnedict" : null,
+                      j.attribution.dbpedia ? "DBpedia" : null,
+                    ]
+                      .filter(Boolean)
+                      .join(", ") || "—"}
+                  </p>
+                </section>
+              )}
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -843,15 +977,24 @@ function VocabForm() {
     });
   }
 
-  function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!word.trim() && !meaning.trim()) return;
+    const w = word.trim();
+    let radicalComponents: string[] | undefined;
+    try {
+      const merged = await fetchKanjiShapeMerged(w);
+      radicalComponents = normalizeRadicalsForStorage(w, merged);
+    } catch {
+      /* shapes are optional — ignore lookup failures */
+    }
     addVocab({
-      word: word.trim(),
+      word: w,
       reading: reading.trim(),
       meaning: meaning.trim(),
       notes: notes.trim(),
       jisho: jishoSnapshot,
+      radicalComponents,
     });
     setWord("");
     setReading("");
@@ -907,7 +1050,14 @@ function vocabActions(v: VocabEntry, remove: (id: string) => void) {
         type="button"
         className="btn ghost"
         onClick={() =>
-          copyLines([v.word, v.reading ? `reading: ${v.reading}` : "", v.meaning].filter(Boolean))
+          copyLines(
+            [
+              v.word,
+              v.reading ? `reading: ${v.reading}` : "",
+              v.radicalComponents?.length ? `shapes: ${v.radicalComponents.join(" ")}` : "",
+              v.meaning,
+            ].filter(Boolean),
+          )
         }
       >
         Copy all
@@ -954,6 +1104,12 @@ function VocabPanel(props: {
             <div className="big mincho">{v.word || "—"}</div>
             <div className="meta">{v.reading || "\u00a0"}</div>
             <div className="meaning">{v.meaning || "(no meaning)"}</div>
+            {v.radicalComponents?.length ? (
+              <div className="kanji-shape-preview mincho" title="KRAD shape primitives">
+                {v.radicalComponents.slice(0, 10).join(" · ")}
+                {v.radicalComponents.length > 10 ? "…" : ""}
+              </div>
+            ) : null}
             {v.jisho || v.sourcePassageTitle ? (
               <div className="entry-mini-tags">
                 {v.sourcePassageTitle ? (
@@ -1072,7 +1228,7 @@ function dueBack(c: DueCard, showRomaji: boolean): ReactNode {
       <div className="study-reading">{reading || "(no reading saved)"}</div>
       {romajiLine ? <div className="study-romaji">{romajiLine}</div> : null}
       <div className="study-back">{c.entry.meaning || "(no meaning saved)"}</div>
-      {c.kind === "kanji" && c.entry.radicalComponents?.length ? (
+      {c.entry.radicalComponents?.length ? (
         <div className="study-shapes" aria-label="Shape parts (KRAD)">
           {c.entry.radicalComponents.map((p) => (
             <span key={p} className="study-shape mincho">
@@ -1179,8 +1335,13 @@ function StudyPanel(props: {
 
   const [ix, setIx] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  const [detailTarget, setDetailTarget] = useState<DetailTarget | null>(null);
 
   const current = queue[ix] ?? null;
+
+  const entryDetailModal = (
+    <EntryDetailModal target={detailTarget} onClose={() => setDetailTarget(null)} />
+  );
 
   const totalInDeck = useMemo(
     () => countItemsInDeck(store, deckFilter, props.passageFilter),
@@ -1194,6 +1355,7 @@ function StudyPanel(props: {
   useEffect(() => {
     setIx(0);
     setRevealed(false);
+    setDetailTarget(null);
   }, [scope, deckFilter, props.passageFilter]);
 
   useEffect(() => {
@@ -1204,6 +1366,7 @@ function StudyPanel(props: {
     setNow(new Date());
     setIx(0);
     setRevealed(false);
+    setDetailTarget(null);
   }
 
   function confirmReset(who: string, run: () => void) {
@@ -1262,22 +1425,29 @@ function StudyPanel(props: {
 
   if (queue.length === 0) {
     return (
-      <StudyShell controls={<StudyControlsInline {...controlsProps} />}>{emptyMessage}</StudyShell>
+      <>
+        {entryDetailModal}
+        <StudyShell controls={<StudyControlsInline {...controlsProps} />}>{emptyMessage}</StudyShell>
+      </>
     );
   }
 
   if (!current) {
     return (
-      <StudyShell controls={<StudyControlsInline {...controlsProps} />}>
-        <p className="empty">Queue updated — reloading.</p>
-        <button type="button" className="btn ghost" style={{ margin: "1rem auto", display: "block" }} onClick={reshuffleStamp}>
-          Reload queue
-        </button>
-      </StudyShell>
+      <>
+        {entryDetailModal}
+        <StudyShell controls={<StudyControlsInline {...controlsProps} />}>
+          <p className="empty">Queue updated — reloading.</p>
+          <button type="button" className="btn ghost" style={{ margin: "1rem auto", display: "block" }} onClick={reshuffleStamp}>
+            Reload queue
+          </button>
+        </StudyShell>
+      </>
     );
   }
 
   function advance() {
+    setDetailTarget(null);
     if (ix + 1 >= queue.length) {
       reshuffleStamp();
     } else {
@@ -1300,7 +1470,9 @@ function StudyPanel(props: {
     scope === "due" ? `${queue.length} due` : `${queue.length} cards (cram)`;
 
   return (
-    <StudyShell controls={<StudyControlsInline {...controlsProps} />}>
+    <>
+      {entryDetailModal}
+      <StudyShell controls={<StudyControlsInline {...controlsProps} />}>
       <div className="toolbar study-session-bar">
         <span className="session-meta">
           {queueLabel}
@@ -1313,26 +1485,47 @@ function StudyPanel(props: {
         </button>
       </div>
 
-      <button
-        type="button"
-        className={`study-card mincho`}
-        aria-label={revealed ? "Hide answer" : "Reveal answer"}
-        onClick={() => setRevealed((r) => !r)}
-      >
-        {!revealed ? (
-          <>
-            <div className="study-front">{dueFront(current)}</div>
-            <div className="small-hint">{current.kind === "kanji" ? "Kanji" : "Vocabulary"} · tap to reveal</div>
-          </>
-        ) : (
-          <>
-            <div className="study-front" style={{ fontSize: "2rem", marginBottom: "0.25rem" }}>
-              {dueFront(current)}
-            </div>
-            {dueBack(current, showRomajiOnReveal)}
-          </>
-        )}
-      </button>
+      <div className="study-card-wrap">
+        {revealed ? (
+          <button
+            type="button"
+            className="btn ghost study-detail-trigger"
+            aria-label="Open full entry details"
+            title="Full entry, Jisho snapshot, and shape components"
+            onClick={() =>
+              setDetailTarget(
+                current.kind === "kanji"
+                  ? { kind: "kanji", entry: current.entry }
+                  : { kind: "vocabulary", entry: current.entry },
+              )
+            }
+          >
+            <span className="study-detail-trigger-glyph" aria-hidden>
+              ⓘ
+            </span>
+          </button>
+        ) : null}
+        <button
+          type="button"
+          className={`study-card mincho`}
+          aria-label={revealed ? "Hide answer" : "Reveal answer"}
+          onClick={() => setRevealed((r) => !r)}
+        >
+          {!revealed ? (
+            <>
+              <div className="study-front">{dueFront(current)}</div>
+              <div className="small-hint">{current.kind === "kanji" ? "Kanji" : "Vocabulary"} · tap to reveal</div>
+            </>
+          ) : (
+            <>
+              <div className="study-front" style={{ fontSize: "2rem", marginBottom: "0.25rem" }}>
+                {dueFront(current)}
+              </div>
+              {dueBack(current, showRomajiOnReveal)}
+            </>
+          )}
+        </button>
+      </div>
 
       {!revealed ? null : updateSchedule ? (
         <>
@@ -1363,6 +1556,7 @@ function StudyPanel(props: {
         </>
       )}
     </StudyShell>
+    </>
   );
 }
 

@@ -211,13 +211,22 @@ export function PassageReaderTab() {
         const row = p.vocabulary.find((x) => x.id === id);
         if (row && (row.surface.trim() || row.english.trim())) {
           const notes = row.note.trim();
+          const w = row.surface.trim();
+          let radicalComponents: string[] | undefined;
+          try {
+            const merged = await fetchKanjiShapeMerged(w);
+            radicalComponents = normalizeRadicalsForStorage(w, merged);
+          } catch {
+            /* optional */
+          }
           addVocab({
-            word: row.surface.trim(),
+            word: w,
             reading: row.reading.trim(),
             meaning: row.english.trim(),
             notes,
             sourcePassageId: selected.id,
             sourcePassageTitle: passageTitle,
+            radicalComponents,
           });
           n += 1;
         }

@@ -17,93 +17,7 @@
         "口",
         "⺌",
         "田"
-      ]
-    },
-    {
-      "chars": "噛み潰す",
-      "readings": "かみつぶす",
-      "meaning": "to crush by biting",
-      "notes": "「噛む」 (かむ) is to bite. 「潰す」 (つぶす) is to crush/smash. Together, it's 'bite and crush'.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "712912c3-475a-48d7-858b-f9e1c4dfcb0f",
-      "createdAt": "2026-05-03T09:38:28.733Z"
-    },
-    {
-      "chars": "螺旋",
-      "readings": "らせん",
-      "meaning": "spiral; helix",
-      "notes": "「螺」 (ら) refers to a spiral shell (like a conch). 「旋」 (せん) means to revolve/rotate. Think of a 'revolving shell' for a spiral.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "a1e9c2e5-6f0c-4299-a72c-8752eef60f7b",
-      "createdAt": "2026-05-03T09:38:28.748Z"
-    },
-    {
-      "chars": "知恵の輪",
-      "readings": "ちえのわ",
-      "meaning": "wisdom ring (puzzle)",
-      "notes": "「知恵」 (ちえ) is wisdom/intelligence. 「輪」 (わ) is a ring/loop. A 'ring of wisdom' is a puzzle that tests your intellect.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "7483bcb5-f7be-4d06-a112-10ee0d99adc8",
-      "createdAt": "2026-05-03T09:38:28.762Z"
-    },
-    {
-      "chars": "朝焼け",
-      "readings": "あさやけ",
-      "meaning": "morning glow; sunrise colors",
-      "notes": "「朝」 (あさ) is morning. 「焼け」 (やけ) comes from 「焼ける」 (やける) meaning to burn/be scorched, referring to the sky being 'burnt' with color. So, 'morning burn' is the sunrise glow.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "421b30f9-cab4-409f-9abf-f34e36abee08",
-      "createdAt": "2026-05-03T09:38:28.783Z"
-    },
-    {
-      "chars": "好都合",
-      "readings": "こうつごう",
-      "meaning": "convenient; opportune",
-      "notes": "「好」 (こう) means good/favorable. 「都合」 (つごう) means circumstances/convenience. So, 'favorable circumstances' is convenient.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "4f67e8f8-0f54-4e6d-859b-6b734d8cc3b9",
-      "createdAt": "2026-05-03T09:38:28.796Z"
-    },
-    {
-      "chars": "未完成",
-      "readings": "みかんせい",
-      "meaning": "incomplete; unfinished",
-      "notes": "「未」 (み) is a prefix meaning 'not yet'. 「完成」 (かんせい) means completion. So, 'not yet complete' is incomplete.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "b235ad32-b0dd-4d7a-9f82-b6e73b5f23e6",
-      "createdAt": "2026-05-03T09:38:28.813Z"
-    },
-    {
-      "chars": "懐柔",
-      "readings": "かいじゅう",
-      "meaning": "to pacify; to coax",
-      "notes": "「懐」 (かい) means bosom/cherish. 「柔」 (じゅう) means soft/gentle. To 'gently embrace' implies pacifying or winning over.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "120be8c2-cab5-4f15-927f-4fd32ceaff12",
-      "createdAt": "2026-05-03T09:38:28.829Z"
-    },
-    {
-      "chars": "延長線上",
-      "readings": "えんちょうせんじょう",
-      "meaning": "on the extension (of a line)",
-      "notes": "「延」 (えん) means extend. 「長」 (ちょう) means long. 「線」 (せん) means line. 「上」 (じょう) means on/above. So, 'on the extended line'.",
-      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
-      "sourcePassageTitle": "kaijuu song",
-      "id": "9f77c732-ac2a-4cf1-b3f4-d4ff2551651a",
-      "createdAt": "2026-05-03T09:38:28.844Z"
-    },
-    {
-      "chars": "怪獣",
-      "readings": "かいじゅう",
-      "meaning": "monster; Kaiju",
-      "notes": "",
+      ],
       "jisho": {
         "slug": "怪獣",
         "is_common": true,
@@ -163,18 +77,242 @@
           "jmnedict": false,
           "dbpedia": false
         }
+      }
+    },
+    {
+      "chars": "噛み潰す",
+      "readings": "かみつぶす",
+      "meaning": "to crush by biting",
+      "notes": "「噛む」 (かむ) is to bite. 「潰す」 (つぶす) is to crush/smash. Together, it's 'bite and crush'.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "712912c3-475a-48d7-858b-f9e1c4dfcb0f",
+      "createdAt": "2026-05-03T09:38:28.733Z",
+      "jisho": {
+        "slug": "噛み潰す",
+        "is_common": false,
+        "tags": [],
+        "jlpt": [],
+        "japanese": [
+          {
+            "word": "噛み潰す",
+            "reading": "かみつぶす"
+          },
+          {
+            "word": "噛潰す",
+            "reading": "かみつぶす"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "to chew up"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'su' ending",
+              "Transitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      }
+    },
+    {
+      "chars": "螺旋",
+      "readings": "らせん",
+      "meaning": "spiral; helix",
+      "notes": "「螺」 (ら) refers to a spiral shell (like a conch). 「旋」 (せん) means to revolve/rotate. Think of a 'revolving shell' for a spiral.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "a1e9c2e5-6f0c-4299-a72c-8752eef60f7b",
+      "createdAt": "2026-05-03T09:38:28.748Z",
+      "jisho": {
+        "slug": "螺旋",
+        "is_common": true,
+        "tags": [],
+        "jlpt": [],
+        "japanese": [
+          {
+            "word": "螺旋",
+            "reading": "らせん"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "spiral",
+              "helix"
+            ],
+            "parts_of_speech": [
+              "Noun"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "screw"
+            ],
+            "parts_of_speech": [
+              "Noun"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [
+              "ねじ"
+            ],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
       },
       "radicalComponents": [
-        "土",
-        "忄",
-        "又",
-        "犬",
-        "口",
-        "⺌",
-        "田"
-      ],
-      "id": "c2a7f9ef-ea67-47d7-a758-b20f5899148e",
-      "createdAt": "2026-05-03T16:57:12.390Z"
+        "糸",
+        "幺",
+        "小",
+        "虫",
+        "田",
+        "疋",
+        "方"
+      ]
+    },
+    {
+      "chars": "知恵の輪",
+      "readings": "ちえのわ",
+      "meaning": "wisdom ring (puzzle)",
+      "notes": "「知恵」 (ちえ) is wisdom/intelligence. 「輪」 (わ) is a ring/loop. A 'ring of wisdom' is a puzzle that tests your intellect.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "7483bcb5-f7be-4d06-a112-10ee0d99adc8",
+      "createdAt": "2026-05-03T09:38:28.762Z",
+      "jisho": {
+        "slug": "知恵の輪",
+        "is_common": false,
+        "tags": [],
+        "jlpt": [],
+        "japanese": [
+          {
+            "word": "知恵の輪",
+            "reading": "ちえのわ"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "disentanglement puzzle",
+              "wire puzzle"
+            ],
+            "parts_of_speech": [
+              "Expressions (phrases, clauses, etc.)",
+              "Noun"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "Disentanglement puzzle"
+            ],
+            "parts_of_speech": [
+              "Wikipedia definition"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": [
+              {
+                "text": "Read “Disentanglement puzzle” on English Wikipedia",
+                "url": "http://en.wikipedia.org/wiki/Disentanglement_puzzle?oldid=494117359"
+              },
+              {
+                "text": "Read “知恵の輪” on Japanese Wikipedia",
+                "url": "http://ja.wikipedia.org/wiki/知恵の輪?oldid=38949944"
+              }
+            ]
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      }
+    },
+    {
+      "chars": "朝焼け",
+      "readings": "あさやけ",
+      "meaning": "morning glow; sunrise colors",
+      "notes": "「朝」 (あさ) is morning. 「焼け」 (やけ) comes from 「焼ける」 (やける) meaning to burn/be scorched, referring to the sky being 'burnt' with color. So, 'morning burn' is the sunrise glow.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "421b30f9-cab4-409f-9abf-f34e36abee08",
+      "createdAt": "2026-05-03T09:38:28.783Z"
+    },
+    {
+      "chars": "好都合",
+      "readings": "こうつごう",
+      "meaning": "convenient; opportune",
+      "notes": "「好」 (こう) means good/favorable. 「都合」 (つごう) means circumstances/convenience. So, 'favorable circumstances' is convenient.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "4f67e8f8-0f54-4e6d-859b-6b734d8cc3b9",
+      "createdAt": "2026-05-03T09:38:28.796Z"
+    },
+    {
+      "chars": "未完成",
+      "readings": "みかんせい",
+      "meaning": "incomplete; unfinished",
+      "notes": "「未」 (み) is a prefix meaning 'not yet'. 「完成」 (かんせい) means completion. So, 'not yet complete' is incomplete.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "b235ad32-b0dd-4d7a-9f82-b6e73b5f23e6",
+      "createdAt": "2026-05-03T09:38:28.813Z"
+    },
+    {
+      "chars": "懐柔",
+      "readings": "かいじゅう",
+      "meaning": "to pacify; to coax",
+      "notes": "「懐」 (かい) means bosom/cherish. 「柔」 (じゅう) means soft/gentle. To 'gently embrace' implies pacifying or winning over.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "120be8c2-cab5-4f15-927f-4fd32ceaff12",
+      "createdAt": "2026-05-03T09:38:28.829Z"
+    },
+    {
+      "chars": "延長線上",
+      "readings": "えんちょうせんじょう",
+      "meaning": "on the extension (of a line)",
+      "notes": "「延」 (えん) means extend. 「長」 (ちょう) means long. 「線」 (せん) means line. 「上」 (じょう) means on/above. So, 'on the extended line'.",
+      "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
+      "sourcePassageTitle": "kaijuu song",
+      "id": "9f77c732-ac2a-4cf1-b3f4-d4ff2551651a",
+      "createdAt": "2026-05-03T09:38:28.844Z"
     }
   ],
   "vocabulary": [
@@ -426,7 +564,110 @@
       "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
       "sourcePassageTitle": "kaijuu song",
       "id": "d7ab2e96-7c0b-42f4-836b-ecec51d6c71c",
-      "createdAt": "2026-05-03T16:58:54.428Z"
+      "createdAt": "2026-05-03T16:58:54.428Z",
+      "jisho": {
+        "slug": "散る",
+        "is_common": true,
+        "tags": [
+          "wanikani31"
+        ],
+        "jlpt": [
+          "jlpt-n2"
+        ],
+        "japanese": [
+          {
+            "word": "散る",
+            "reading": "ちる"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "to fall (e.g. blossoms, leaves)"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'ru' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to scatter",
+              "to be dispersed"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'ru' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to disappear",
+              "to dissolve",
+              "to break up"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'ru' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to spread",
+              "to run",
+              "to blur"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'ru' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to die a noble death"
+            ],
+            "parts_of_speech": [
+              "Godan verb with 'ru' ending",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      }
     },
     {
       "word": "実",
@@ -526,7 +767,40 @@
       "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
       "sourcePassageTitle": "kaijuu song",
       "id": "8fa7313d-7cf6-4b04-8589-4926bb8bd63d",
-      "createdAt": "2026-05-03T16:58:54.428Z"
+      "createdAt": "2026-05-03T16:58:54.428Z",
+      "jisho": {
+        "slug": "暗がり",
+        "is_common": false,
+        "tags": [],
+        "jlpt": [],
+        "japanese": [
+          {
+            "word": "暗がり",
+            "reading": "くらがり"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "darkness"
+            ],
+            "parts_of_speech": [
+              "Noun"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      }
     },
     {
       "word": "慣れる",
@@ -571,10 +845,10 @@
   ],
   "srsMap": {
     "kanji:27b5e1da-a79a-490a-919f-c1b26897b377": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T09:38:28.715Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "kanji:712912c3-475a-48d7-858b-f9e1c4dfcb0f": {
       "ease": 2.5,
@@ -583,10 +857,10 @@
       "due": "2026-05-03T09:38:28.733Z"
     },
     "kanji:a1e9c2e5-6f0c-4299-a72c-8752eef60f7b": {
-      "ease": 2.3,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
       "intervalDays": 0,
-      "due": "2026-05-03T17:10:02.755Z"
+      "due": "2026-05-04T05:34:20.985Z"
     },
     "kanji:7483bcb5-f7be-4d06-a112-10ee0d99adc8": {
       "ease": 2.5,
@@ -595,22 +869,22 @@
       "due": "2026-05-03T09:38:28.762Z"
     },
     "kanji:421b30f9-cab4-409f-9abf-f34e36abee08": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T09:38:28.784Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:22:11.578Z"
     },
     "kanji:4f67e8f8-0f54-4e6d-859b-6b734d8cc3b9": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
-      "due": "2026-05-03T09:38:28.797Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:19:57.360Z"
     },
     "kanji:b235ad32-b0dd-4d7a-9f82-b6e73b5f23e6": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T09:38:28.813Z"
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "kanji:120be8c2-cab5-4f15-927f-4fd32ceaff12": {
       "ease": 2.5,
@@ -619,58 +893,52 @@
       "due": "2026-05-03T09:38:28.830Z"
     },
     "kanji:9f77c732-ac2a-4cf1-b3f4-d4ff2551651a": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T09:38:28.844Z"
-    },
-    "kanji:c2a7f9ef-ea67-47d7-a758-b20f5899148e": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:57:12.391Z"
+      "ease": 2.1599999999999997,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:83d0e207-8565-42d2-a2a9-65d690dc0229": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:54.428Z"
+      "ease": 2.6,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:3ff5aef8-209b-4acf-93a1-a6bfb0874794": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:8449e7f4-501e-415c-b603-c9206e0db9b3": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:19:25.190Z"
     },
     "vocabulary:d26c92db-aba4-40d2-b22b-1159a1387211": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:35:58.419Z"
     },
     "vocabulary:c90b5619-1ba7-4225-bc65-35354ba4c790": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:06:02.113Z"
     },
     "vocabulary:42db5b01-9053-4c41-b91b-6ce238db21ae": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:918fec0f-4542-4d7e-bbe3-0b005f5acfa8": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:44c7dcf5-48f7-451f-b0ad-2470ea96b003": {
       "ease": 2.5,
@@ -679,76 +947,76 @@
       "due": "2026-05-03T16:58:56.995Z"
     },
     "vocabulary:69a5431e-1f59-4f5c-97d2-0c5dfadbede7": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.2199999999999998,
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-11T03:30:00.000Z"
     },
     "vocabulary:e7bb2c28-f1ea-491e-a92d-6bffa37efd7d": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:051fb283-9bf4-427f-910c-3885ca958561": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:20:34.771Z"
     },
     "vocabulary:f09e7a25-ebc4-4e81-81d3-13bab0d190ba": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:24:54.871Z"
     },
     "vocabulary:fcc0097c-1010-4182-b207-0c85d762f048": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-11T03:30:00.000Z"
     },
     "vocabulary:5bd365ff-3f5d-4be1-ba02-612b45c0eda8": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:22:44.096Z"
     },
     "vocabulary:3a5d70d0-8e23-4683-a040-c58aa54a3576": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:870c795d-338c-4990-9165-b68c0fbf49df": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:2cf7dcd7-cc3d-4e1b-a729-04a581749d4c": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:13:51.496Z"
     },
     "vocabulary:9b95540f-53ed-49b2-93bf-eef10ed65e78": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.1599999999999997,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:b45b2f9f-5dea-4da2-8c9b-d819af3ec81d": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:29ab2768-954e-44a8-b784-7f161d4ef9d7": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.2199999999999998,
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-11T03:30:00.000Z"
     },
     "vocabulary:b70e7688-eb5d-4fcb-8b25-0c7ad280ea11": {
       "ease": 2.5,
@@ -757,22 +1025,22 @@
       "due": "2026-05-03T16:58:56.995Z"
     },
     "vocabulary:a0c138d2-4f88-442d-89bc-ebbd9f1967a7": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-11T03:30:00.000Z"
     },
     "vocabulary:41255f21-b488-489e-ac50-b9094aa406b1": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:23:42.015Z"
     },
     "vocabulary:141138b1-e1f4-427f-a220-f71711cc845f": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:09:06.800Z"
     },
     "vocabulary:d7ab2e96-7c0b-42f4-836b-ecec51d6c71c": {
       "ease": 2.5,
@@ -782,15 +1050,15 @@
     },
     "vocabulary:38a343d4-0667-4ab8-8344-dc0700870634": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:039f5938-9912-4c9d-9df5-5a4640de3504": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:fe4817dc-c906-44e3-bfbd-bf0b14193423": {
       "ease": 2.5,
@@ -799,28 +1067,28 @@
       "due": "2026-05-03T16:58:56.995Z"
     },
     "vocabulary:8f5b03ad-7ef5-4754-b7b1-0627a7941409": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:10:09.772Z"
     },
     "vocabulary:12d14aac-88fd-490c-9270-5f43114c39cd": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-11T03:30:00.000Z"
     },
     "vocabulary:b6490a1a-005d-462e-b90c-6a3ce8d98709": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:20:21.865Z"
     },
     "vocabulary:1612b5af-cada-423d-a479-eed44e68be9f": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.36,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:f9390c40-6a28-4ebf-9457-0fd651fe5484": {
       "ease": 2.5,
@@ -830,39 +1098,39 @@
     },
     "vocabulary:bf3fef3a-3e01-44c8-988d-531a6b824e44": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:8fa7313d-7cf6-4b04-8589-4926bb8bd63d": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.1599999999999997,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:b145b947-06d0-48d3-9146-d6756520540c": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.0999999999999996,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-04T05:41:57.599Z"
     },
     "vocabulary:8c16ed05-012f-4826-bac1-acf289c61365": {
       "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:468c2ede-27b3-43e1-af77-bd213b2484c4": {
-      "ease": 2.5,
-      "intervalDays": 0,
-      "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "ease": 2.1599999999999997,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-05T03:30:00.000Z"
     },
     "vocabulary:7504e454-5d53-481f-a0da-de1582ed94d5": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-05T08:06:35.100Z"
     }
   }
 }

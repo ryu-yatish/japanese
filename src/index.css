@@ -109,6 +109,7 @@ body {
 
 .mincho {
   font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: xxx-large;
 }
 
 .app-shell {
@@ -838,6 +839,47 @@ table.data th {
   padding: 0.75rem;
 }
 
+.study-card-wrap {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.study-card-wrap .study-card {
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.study-detail-trigger {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  z-index: 2;
+  width: 2.4rem;
+  height: 2.4rem;
+  min-height: unset;
+  padding: 0;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-size: 0.92rem;
+  opacity: 0.88;
+  background: color-mix(in srgb, var(--surface-elevated) 75%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 22%, var(--border));
+}
+
+.study-detail-trigger:hover {
+  opacity: 1;
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent-soft) 40%, var(--surface-elevated));
+}
+
+.study-detail-trigger-glyph {
+  font-family: inherit;
+}
+
 .study-card {
   min-height: 220px;
   border-radius: 12px;
@@ -850,7 +892,6 @@ table.data th {
     var(--surface);
   padding: 1.5rem 1.25rem;
   cursor: pointer;
-  margin-bottom: 1rem;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1068,118 +1109,105 @@ tr.data-row-clickable:hover td {
   width: 100%;
   max-width: 520px;
   margin: auto;
-  border-radius: 16px;
+  border-radius: 18px;
   border: 1px solid var(--border);
   background: var(--surface-elevated);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
 }
 
-/* Kanji entry modal — larger type (~2× base); shape primitives emphasized further */
+.modal-panel.modal-panel-wide {
+  max-width: min(94vw, 58rem);
+}
+
+/* Kanji entry modal — richer type inside the secondary column only */
 .modal-panel-kanji {
-  max-width: min(96vw, 52rem);
+  max-width: min(94vw, 60rem);
 }
 
-.modal-panel-kanji .modal-head {
-  padding: 1.15rem 1.15rem 0.85rem;
-}
-
-.modal-panel-kanji .modal-title {
-  font-size: clamp(2.2rem, 5.5vw, 3.1rem);
-  font-weight: 600;
-  line-height: 1.2;
+/* Kanji detail — typography scoped to hero + sidebar (split layout) */
+.modal-panel.modal-panel-wide .modal-head {
+  padding: 0.85rem 1.2rem;
 }
 
 .modal-panel-kanji .modal-close {
-  font-size: 1.05rem;
+  font-size: 0.88rem;
 }
 
-.modal-panel-kanji .modal-body {
-  padding: 1.15rem 1.15rem 1.5rem;
+.modal-panel-kanji .modal-detail-side .modal-subhead {
+  margin-top: 0.85rem;
+  font-size: 1.02rem;
 }
 
-.modal-panel-kanji .modal-kicker {
-  font-size: 1rem;
-  letter-spacing: 0.05em;
+.modal-panel-kanji .modal-side-shapes .modal-dl.modal-dl-shape {
+  font-size: 1.32rem;
+  grid-template-columns: minmax(6.65rem, 8.85rem) 1fr;
+  gap: 0.42rem 0.65rem;
+  line-height: 1.4;
 }
 
-.modal-panel-kanji .modal-subhead {
-  font-size: 1.28rem;
+.modal-panel-kanji .modal-side-shapes .modal-dl.modal-dl-shape dt {
+  font-size: 0.82em;
 }
 
-.modal-panel-kanji .modal-section + .modal-section {
-  margin-top: 1.5rem;
+.modal-panel-kanji .modal-detail-side .modal-meta {
+  font-size: 1.06rem;
+  line-height: 1.42;
 }
 
-.modal-panel-kanji .modal-dl {
-  font-size: 1.72rem;
-  grid-template-columns: minmax(8.5rem, 11rem) 1fr;
-  gap: 0.45rem 0.85rem;
-  line-height: 1.45;
+.modal-panel-kanji .modal-detail-side .modal-empty {
+  font-size: 1.12rem;
+  line-height: 1.42;
 }
 
-.modal-panel-kanji .modal-dl dt {
-  font-size: 0.92em;
+.modal-panel-kanji .modal-detail-side .tag-pill {
+  font-size: 0.86rem;
+  padding: 0.26rem 0.52rem;
 }
 
-.modal-panel-kanji .modal-meta {
-  font-size: 1.38rem;
-  line-height: 1.45;
-}
-
-.modal-panel-kanji .modal-empty {
-  font-size: 1.45rem;
-  line-height: 1.45;
-}
-
-.modal-panel-kanji .modal-jlpt-line {
-  font-size: 1.72rem;
-}
-
-.modal-panel-kanji .modal-jlpt-line strong {
-  font-size: 1.05rem;
-}
-
-.modal-panel-kanji .tag-pill {
-  font-size: 1.18rem;
-  padding: 0.3rem 0.62rem;
-}
-
-.modal-panel-kanji .modal-forms ul {
-  font-size: 1.65rem;
+.modal-panel-kanji .modal-detail-side .modal-forms ul {
+  font-size: 1.2rem;
 }
 
 .modal-panel-kanji .sense-pos,
 .modal-panel-kanji .sense-extra {
-  font-size: 1.28rem;
+  font-size: 1rem;
 }
 
 .modal-panel-kanji .sense-defs {
-  font-size: 1.62rem;
+  font-size: 1.16rem;
 }
 
 .modal-panel-kanji .sense-links a {
-  font-size: 1.28rem;
+  font-size: 1rem;
 }
 
 .modal-panel-kanji .modal-shape-row {
-  gap: 0.55rem;
-  margin-top: 0.5rem;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
 }
 
 .modal-panel-kanji .mini-tag.radical-shape,
 .modal-panel-kanji .mini-tag.radical-shape-suggested {
-  font-size: clamp(2.35rem, 6vw, 3.2rem);
-  padding: 0.42rem 0.75rem;
+  font-size: clamp(2rem, 4.5vw, 2.75rem);
+  padding: 0.38rem 0.62rem;
   border-radius: 12px;
-  line-height: 1.05;
+  line-height: 1.08;
 }
 
-.modal-panel-kanji .btn {
-  font-size: 1.12rem;
+.modal-panel-wide .modal-detail-side .btn {
+  font-size: 0.92rem;
 }
 
-.modal-panel-kanji code {
-  font-size: 0.9em;
+.modal-panel-wide .modal-detail-side code {
+  font-size: 0.88rem;
+}
+
+.modal-panel-kanji .modal-hero-reading {
+  font-size: clamp(1.05rem, 2.1vw, 1.42rem);
+}
+
+.modal-panel-kanji .modal-hero-meaning {
+  font-size: clamp(1.08rem, 2vw, 1.38rem);
 }
 
 .modal-head {
@@ -1189,6 +1217,24 @@ tr.data-row-clickable:hover td {
   gap: 0.75rem;
   padding: 1rem 1rem 0.65rem;
   border-bottom: 1px solid var(--border);
+}
+
+.modal-head-meta {
+  margin: 0;
+}
+
+.modal-head-type {
+  display: inline-block;
+  margin: 0;
+  padding: 0.22rem 0.55rem;
+  border-radius: 8px;
+  font-size: 0.71rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--surface) 65%, transparent);
+  border: 1px solid var(--border);
 }
 
 .modal-title {
@@ -1207,6 +1253,183 @@ tr.data-row-clickable:hover td {
   padding: 1rem 1rem 1.25rem;
   max-height: min(76vh, 640px);
   overflow-y: auto;
+}
+
+.modal-body.modal-body-split {
+  padding: 0 1.25rem 1.35rem;
+  max-height: min(82vh, 700px);
+}
+
+.modal-detail-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.1fr);
+  gap: 0 1.5rem;
+  align-items: start;
+}
+
+.modal-detail-main {
+  padding: 1.15rem 0 0;
+  min-width: 0;
+}
+
+.modal-detail-side {
+  padding: 1.15rem 0 0;
+  min-width: 0;
+}
+
+.modal-hero-display {
+  margin: 0 0 0.42rem;
+  font-size: clamp(1.95rem, 4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.14;
+  word-break: break-word;
+}
+
+.modal-hero-reading {
+  margin: 0;
+  font-size: 1.06rem;
+  color: var(--muted);
+}
+
+.modal-hero-reading-empty {
+  font-style: italic;
+  opacity: 0.92;
+}
+
+.modal-hero-meaning {
+  margin: 1.05rem 0 0;
+  font-size: 1.04rem;
+  line-height: 1.53;
+  color: var(--ink);
+}
+
+.modal-quick-tags {
+  margin-top: 1.05rem;
+}
+
+.modal-quick-tags.modal-tag-row {
+  margin-bottom: 0;
+}
+
+.modal-side-section {
+  padding: 0 0 1.05rem;
+  margin: 0 0 1.05rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-side-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.modal-side-section.modal-side-secondary {
+  padding: 1.05rem 1.08rem;
+  margin-top: 0.15rem;
+  margin-bottom: 0 !important;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--surface) 55%, transparent);
+}
+
+.modal-side-kicker {
+  margin: 0 0 0.55rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+}
+
+.modal-side-heading-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.45rem;
+}
+
+.modal-side-heading-row .modal-side-kicker {
+  margin-bottom: 0;
+}
+
+.modal-side-ext-link {
+  flex-shrink: 0;
+}
+
+.modal-dl-shape {
+  gap: 0.45rem 0.75rem;
+}
+
+.modal-empty-strong {
+  color: color-mix(in srgb, var(--ink) 88%, transparent);
+  font-weight: 500;
+  margin-top: 0 !important;
+}
+
+.modal-meta-strong {
+  margin-top: 0.75rem !important;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.slug-line {
+  margin-top: 0.62rem !important;
+}
+
+.slug-label {
+  display: inline-block;
+  margin-right: 0.4rem;
+  font-size: 0.71rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.slug-line code {
+  font-size: 0.84rem;
+}
+
+.modal-meta-dim {
+  color: var(--muted);
+}
+
+.modal-jisho-hits-side {
+  max-height: min(240px, 34vh);
+  overflow-y: auto;
+}
+
+.attribution-footer {
+  margin-top: 1rem !important;
+  padding-top: 0.8rem !important;
+  border-top: 1px dashed var(--border);
+}
+
+@media (min-width: 781px) {
+  .modal-detail-main {
+    padding-right: 1.35rem;
+    margin-right: 0;
+    border-right: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 780px) {
+  .modal-detail-split {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-detail-main {
+    padding-right: 0;
+    padding-bottom: 1.05rem;
+    margin-bottom: 0.05rem;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .modal-detail-side {
+    padding-top: 1rem;
+  }
 }
 
 .modal-kicker {

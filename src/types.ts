@@ -61,6 +61,10 @@ export interface VocabEntry {
   sourcePassageId?: string;
   sourcePassageTitle?: string;
   jisho?: JishoWordSnapshot;
+  /**
+   * Shape primitives (KRAD) for the written surface — merged across kanji in the word/phrase.
+   */
+  radicalComponents?: string[];
 }
 
 /** SM-2 style card; `due` is ISO timestamp */
