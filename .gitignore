@@ -2,4 +2,5 @@
 /dist/
 gen-lang-client*.json
 .env
+/data/kanjidic2.xml.gz
 

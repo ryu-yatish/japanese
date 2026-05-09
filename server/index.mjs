@@ -11,10 +11,12 @@ import {
   ensurePassagesFile,
 } from "./passages-store.mjs";
 import { getKradMap } from "./krad.mjs";
+import { getKradGlossMap, glossesForParts } from "./krad-gloss.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
 const kradMap = getKradMap(root);
+const kradGlossMap = getKradGlossMap(root);
 const dataDir = path.join(root, "data");
 const dataFile = path.join(dataDir, "store.json");
 
@@ -61,7 +63,7 @@ app.get("/api", (_req, res) => {
       "PUT  /api/passages",
       "POST /api/ai/analyze-passage  body: { text, modelTier?: flash|pro }",
       "GET  /api/jisho?q=<word>  (proxies jisho.org)",
-      "GET  /api/kanji-components?chars=<utf8>  (KRADFILE-u shapes; local data/)",
+      "GET  /api/kanji-components?chars=<utf8>&glossFor=<utf8 optional>  (KRADFILE-u + optional krad-glosses.json)",
     ],
     note: "Gemini via @google/genai (Vertex enterprise): GOOGLE_APPLICATION_CREDENTIALS + GOOGLE_CLOUD_PROJECT (or project_id in key JSON), Vertex AI API enabled, SA needs aiplatform.user; optional VERTEX_LOCATION or GOOGLE_CLOUD_LOCATION (default us-central1), VERTEX_MODEL_*, VERTEX_MAX_OUTPUT_TOKENS_*, GOOGLE_GENAI_API_VERSION (default v1).",
   });
@@ -194,11 +196,18 @@ function kanjiComponentsHandler(req, res) {
       }
     }
   }
+  const glossKeys = new Set(merged);
+  const glossForRaw =
+    typeof req.query.glossFor === "string" ? req.query.glossFor : "";
+  for (const ch of glossForRaw) glossKeys.add(ch);
+  const glosses = glossesForParts(kradGlossMap, glossKeys);
   res.json({
     query: raw,
     graphemes: perChar,
     merged,
-    source: "kradfile-u · EDRDG (CC BY-SA); see data/KRAD-ATTRIBUTION.txt",
+    glosses,
+    source:
+      "kradfile-u · EDRDG (CC BY-SA); see data/KRAD-ATTRIBUTION.txt — English primitive hints from KANJIDIC2-derived krad-glosses.json (see data/KANJIDIC2-ATTRIBUTION.txt)",
   });
 }
 

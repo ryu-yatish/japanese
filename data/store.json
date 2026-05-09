@@ -125,7 +125,18 @@
           "jmnedict": false,
           "dbpedia": false
         }
-      }
+      },
+      "radicalComponents": [
+        "口",
+        "止",
+        "歯",
+        "米",
+        "貝",
+        "目",
+        "ハ",
+        "氵",
+        "十"
+      ]
     },
     {
       "chars": "螺旋",
@@ -313,6 +324,98 @@
       "sourcePassageTitle": "kaijuu song",
       "id": "9f77c732-ac2a-4cf1-b3f4-d4ff2551651a",
       "createdAt": "2026-05-03T09:38:28.844Z"
+    },
+    {
+      "chars": "感じる",
+      "readings": "かんじる",
+      "meaning": "to feel; to sense; to experience",
+      "notes": "",
+      "jisho": {
+        "slug": "感じる",
+        "is_common": true,
+        "tags": [
+          "wanikani13"
+        ],
+        "jlpt": [
+          "jlpt-n3"
+        ],
+        "japanese": [
+          {
+            "word": "感じる",
+            "reading": "かんじる"
+          }
+        ],
+        "senses": [
+          {
+            "english_definitions": [
+              "to feel",
+              "to sense",
+              "to experience"
+            ],
+            "parts_of_speech": [
+              "Ichidan verb",
+              "Transitive verb",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to be moved (by)",
+              "to be touched (by)",
+              "to be impressed (by)",
+              "to respond (to)"
+            ],
+            "parts_of_speech": [
+              "Ichidan verb",
+              "Transitive verb",
+              "Intransitive verb"
+            ],
+            "tags": [],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          },
+          {
+            "english_definitions": [
+              "to become infected with (an illness)",
+              "to catch"
+            ],
+            "parts_of_speech": [
+              "Ichidan verb",
+              "Intransitive verb"
+            ],
+            "tags": [
+              "Dated term"
+            ],
+            "restrictions": [],
+            "see_also": [],
+            "antonyms": [],
+            "info": [],
+            "links": []
+          }
+        ],
+        "attribution": {
+          "jmdict": true,
+          "jmnedict": false,
+          "dbpedia": false
+        }
+      },
+      "radicalComponents": [
+        "ノ",
+        "口",
+        "心",
+        "戈"
+      ],
+      "id": "d9cf71c1-b2b0-49e4-bd58-5604aeb09fc0",
+      "createdAt": "2026-05-05T08:16:58.197Z"
     }
   ],
   "vocabulary": [
@@ -840,7 +943,17 @@
       "sourcePassageId": "3a21e63a-3f0b-4de0-9bde-ff9437a08ad5",
       "sourcePassageTitle": "kaijuu song",
       "id": "7504e454-5d53-481f-a0da-de1582ed94d5",
-      "createdAt": "2026-05-03T16:58:54.428Z"
+      "createdAt": "2026-05-03T16:58:54.428Z",
+      "radicalComponents": [
+        "⺅",
+        "口",
+        "亅",
+        "一",
+        "⺌",
+        "儿",
+        "ノ",
+        "干"
+      ]
     }
   ],
   "srsMap": {
@@ -900,9 +1013,9 @@
     },
     "vocabulary:83d0e207-8565-42d2-a2a9-65d690dc0229": {
       "ease": 2.6,
-      "repetitions": 1,
-      "intervalDays": 1,
-      "due": "2026-05-06T03:30:00.000Z"
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-13T03:30:00.000Z"
     },
     "vocabulary:3ff5aef8-209b-4acf-93a1-a6bfb0874794": {
       "ease": 2.36,
@@ -917,22 +1030,22 @@
       "due": "2026-05-04T05:19:25.190Z"
     },
     "vocabulary:d26c92db-aba4-40d2-b22b-1159a1387211": {
-      "ease": 2.3,
-      "repetitions": 0,
-      "intervalDays": 0,
-      "due": "2026-05-04T05:35:58.419Z"
+      "ease": 2.1599999999999997,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-08T03:30:00.000Z"
     },
     "vocabulary:c90b5619-1ba7-4225-bc65-35354ba4c790": {
       "ease": 2.0999999999999996,
-      "repetitions": 0,
-      "intervalDays": 0,
-      "due": "2026-05-05T08:06:02.113Z"
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-08T03:30:00.000Z"
     },
     "vocabulary:42db5b01-9053-4c41-b91b-6ce238db21ae": {
       "ease": 2.5,
-      "repetitions": 1,
-      "intervalDays": 1,
-      "due": "2026-05-05T03:30:00.000Z"
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-13T03:30:00.000Z"
     },
     "vocabulary:918fec0f-4542-4d7e-bbe3-0b005f5acfa8": {
       "ease": 2.36,
@@ -954,9 +1067,9 @@
     },
     "vocabulary:e7bb2c28-f1ea-491e-a92d-6bffa37efd7d": {
       "ease": 2.36,
-      "repetitions": 1,
-      "intervalDays": 1,
-      "due": "2026-05-05T03:30:00.000Z"
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-13T03:30:00.000Z"
     },
     "vocabulary:051fb283-9bf4-427f-910c-3885ca958561": {
       "ease": 2.3,
@@ -977,10 +1090,10 @@
       "due": "2026-05-11T03:30:00.000Z"
     },
     "vocabulary:5bd365ff-3f5d-4be1-ba02-612b45c0eda8": {
-      "ease": 2.3,
-      "repetitions": 0,
-      "intervalDays": 0,
-      "due": "2026-05-04T05:22:44.096Z"
+      "ease": 2.1599999999999997,
+      "repetitions": 1,
+      "intervalDays": 1,
+      "due": "2026-05-08T03:30:00.000Z"
     },
     "vocabulary:3a5d70d0-8e23-4683-a040-c58aa54a3576": {
       "ease": 2.36,
@@ -1091,10 +1204,10 @@
       "due": "2026-05-06T03:30:00.000Z"
     },
     "vocabulary:f9390c40-6a28-4ebf-9457-0fd651fe5484": {
-      "ease": 2.5,
-      "intervalDays": 0,
+      "ease": 2.3,
       "repetitions": 0,
-      "due": "2026-05-03T16:58:56.995Z"
+      "intervalDays": 0,
+      "due": "2026-05-07T14:14:26.607Z"
     },
     "vocabulary:bf3fef3a-3e01-44c8-988d-531a6b824e44": {
       "ease": 2.5,
@@ -1116,9 +1229,9 @@
     },
     "vocabulary:8c16ed05-012f-4826-bac1-acf289c61365": {
       "ease": 2.5,
-      "repetitions": 1,
-      "intervalDays": 1,
-      "due": "2026-05-06T03:30:00.000Z"
+      "repetitions": 2,
+      "intervalDays": 6,
+      "due": "2026-05-13T03:30:00.000Z"
     },
     "vocabulary:468c2ede-27b3-43e1-af77-bd213b2484c4": {
       "ease": 2.1599999999999997,
@@ -1131,6 +1244,12 @@
       "repetitions": 0,
       "intervalDays": 0,
       "due": "2026-05-05T08:06:35.100Z"
+    },
+    "kanji:d9cf71c1-b2b0-49e4-bd58-5604aeb09fc0": {
+      "ease": 2.3,
+      "repetitions": 0,
+      "intervalDays": 0,
+      "due": "2026-05-07T14:11:55.377Z"
     }
   }
 }

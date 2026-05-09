@@ -961,6 +961,29 @@ table.data th {
   margin: 0.25rem 0 0;
 }
 
+.modal-radical-blocks {
+  align-items: flex-start;
+}
+
+.radical-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.12rem;
+  max-width: 11.5rem;
+}
+
+.radical-gloss {
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: var(--muted);
+  padding-left: 0.05rem;
+}
+
+.modal-meta-tight {
+  margin-bottom: 0.35rem;
+}
+
 .mini-tag.radical-shape {
   font-size: 0.72rem;
   background: color-mix(in srgb, var(--accent) 12%, transparent);

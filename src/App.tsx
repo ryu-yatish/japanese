@@ -21,7 +21,11 @@ import {
 } from "./passageFilter";
 import { getStoredStudyShowRomaji, persistStudyShowRomaji } from "./studyPrefs";
 import { readingToRomajiLine } from "./studyRomaji";
-import { fetchKanjiShapeMerged, normalizeRadicalsForStorage } from "./kanjiComponentsApi";
+import {
+  fetchKanjiComponents,
+  fetchKanjiShapeMerged,
+  normalizeRadicalsForStorage,
+} from "./kanjiComponentsApi";
 
 function AssistBar(props: {
   value: AssistMode;
@@ -223,13 +227,17 @@ function ShapePartsPanel(props: {
   onSaveSuggested: (radicalComponents: string[]) => void;
 }) {
   const chars = props.surface.trim();
+  const stored = props.stored;
+  const storedGlossKey = stored?.length ? [...new Set(stored)].join("") : "";
   const [merged, setMerged] = useState<string[]>([]);
+  const [glosses, setGlosses] = useState<Record<string, string>>({});
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
   useEffect(() => {
     if (!chars) {
       setMerged([]);
+      setGlosses({});
       setErr(null);
       setLoading(false);
       return;
@@ -237,9 +245,12 @@ function ShapePartsPanel(props: {
     let cancelled = false;
     setLoading(true);
     setErr(null);
-    void fetchKanjiShapeMerged(chars)
-      .then((m) => {
-        if (!cancelled) setMerged(m);
+    void fetchKanjiComponents(chars, storedGlossKey)
+      .then((r) => {
+        if (!cancelled) {
+          setMerged(r.merged);
+          setGlosses(r.glosses);
+        }
       })
       .catch((e: Error) => {
         if (!cancelled) setErr(e.message);
@@ -250,12 +261,16 @@ function ShapePartsPanel(props: {
     return () => {
       cancelled = true;
     };
-  }, [chars]);
+  }, [chars, storedGlossKey]);
 
-  const stored = props.stored;
   const suggestion = normalizeRadicalsForStorage(chars, merged);
   const arraysEqual = (a?: string[], b?: string[]) =>
     !!a && !!b && a.length === b.length && a.every((x, i) => x === b[i]);
+  const surfaceGraphemes = [...chars.trim()];
+  const kradTrivialSingle =
+    merged.length === 1 &&
+    surfaceGraphemes.length === 1 &&
+    merged[0] === surfaceGraphemes[0];
 
   if (!chars) return null;
 
@@ -263,28 +278,54 @@ function ShapePartsPanel(props: {
     <>
       <dt>Shape parts</dt>
       <dd className="modal-shape-dd">
+        <p className="modal-meta modal-meta-tight">
+          English hints come from KANJIDIC2 (plus a few stroke / radical-variant hooks). They are mnemonic aids,
+          not official radical names.
+        </p>
         {stored?.length ? (
-          <div className="modal-shape-row">
-            {stored.map((p) => (
-              <span key={p} className="mini-tag radical-shape mincho" title="KRAD primitive">
-                {p}
-              </span>
-            ))}
+          <div className="modal-shape-row modal-radical-blocks">
+            {stored.map((p) => {
+              const g = glosses[p];
+              return (
+                <div key={p} className="radical-block">
+                  <span
+                    className="mini-tag radical-shape mincho"
+                    title={g ? `Dictionary gloss (shape primitive): ${g}` : "KRAD shape primitive"}
+                  >
+                    {p}
+                  </span>
+                  <span className="radical-gloss" title={g ?? "No English gloss in bundled data for this shape"}>
+                    {g ?? "—"}
+                  </span>
+                </div>
+              );
+            })}
           </div>
         ) : (
           <p className="modal-meta">Nothing saved yet — use the suggestion below.</p>
         )}
         {loading ? <p className="modal-meta">Loading KRAD lookup…</p> : null}
         {err ? <p className="modal-meta">Could not load shapes ({err}). Is the local API running?</p> : null}
-        {!loading && suggestion?.length ? (
+        {!loading && !err && chars && suggestion?.length ? (
           <>
             <p className="modal-meta">Suggested from KRADFILE-u (EDRDG):</p>
-            <div className="modal-shape-row">
-              {suggestion.map((p) => (
-                <span key={p} className="mini-tag radical-shape radical-shape-suggested mincho">
-                  {p}
-                </span>
-              ))}
+            <div className="modal-shape-row modal-radical-blocks">
+              {suggestion.map((p) => {
+                const g = glosses[p];
+                return (
+                  <div key={p} className="radical-block">
+                    <span
+                      className="mini-tag radical-shape radical-shape-suggested mincho"
+                      title={g ? `Dictionary gloss (shape primitive): ${g}` : "KRAD shape primitive"}
+                    >
+                      {p}
+                    </span>
+                    <span className="radical-gloss" title={g ?? "No English gloss in bundled data for this shape"}>
+                      {g ?? "—"}
+                    </span>
+                  </div>
+                );
+              })}
             </div>
             {!arraysEqual(stored, suggestion) ? (
               <button
@@ -299,10 +340,14 @@ function ShapePartsPanel(props: {
               <p className="modal-meta">Matches saved shapes.</p>
             )}
           </>
-        ) : !loading && !err && chars && !stored?.length ? (
-          <p className="modal-meta">
-            No KRAD decomposition beyond the character itself (common for simple graphs).
-          </p>
+        ) : !loading && !err && chars ? (
+          !merged.length || kradTrivialSingle ? (
+            <p className="modal-meta">
+              {!merged.length
+                ? "KRAD lookup returned no parts for this surface. Saved shapes above (if any) are unchanged — check that the local API is running with data/kradfile-u.gz."
+                : "No multi-part KRAD split for this character (KRAD only lists the glyph itself)."}
+            </p>
+          ) : null
         ) : null}
       </dd>
     </>

@@ -1,0 +1,13 @@
+KANJIDIC2 / KANJIDIC Project (English meanings)
+
+Used to build data/krad-glosses.json: the first English <meaning> element per
+<literal> is stored for graphemes that appear in KRADFILE-u (shape primitives).
+
+Dictionary file (downloaded by scripts/build-krad-glosses.mjs, not committed):
+  http://ftp.edrdg.org/pub/Nihongo/kanjidic2.xml.gz
+
+Licensing and project:
+  https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+
+Attribution and terms follow the KANJIDIC / EDRDG documentation (Creative Commons
+BY-SA license applies to dictionary content; see EDRDG site for current terms).
